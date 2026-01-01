@@ -1,0 +1,30 @@
+
+The EBSCO Home Task given to Govind Mane is:
+
+1. RESTfull Spring Boot service A exposes /report endpoint, accessible by HTTP GET method.
+2. The endpoint accepts two parameters – date from and date to.
+3. To fulfill the request to /report endpoint service A calls RESTfull Spring Boot service B, /data endpoint using HTTP POST method.
+4.Service B returns static JSON object containing mock data whenever /data endpoint is called.
+5. Service A receives data from service B and appends data range provided in request to a separate field in JSON object. Then is passes response back to caller of /report endpoint.
+6. Service A does validation of input parameters and if data range provided is invalid it returns corresponding HTTP response.
+7. Service A implements retry pattern. If service B is inaccessible service A tries to access it 3 times with exponential backoff delay. If all attempts failed request to /report also failed with corresponding error.
+8. please cover methods with unit tests
+
+
+
+
+
+
+Hi Team - Questions asked during EBSCO interview for - Lead candidate EBSCO first round 1. Started with current project, team structure, SDLC methodologies.
+2. Few questions on Team handling and project management.
+3. Latest java version and it's features.
+4. Java 8 features like lambda expression, it's usage, functional interfaces, streams etc.
+5. Java design patterns.
+6. Microservices design patterns - specifically saga design pattern.
+7. Alternatives for String equals() method.
+8. CICD using jenkins and AWS code pipeline code commit and code build
+9. AWS serverless when to use and benefits.
+10. Few questions on Agile practices. 
+
+EBSCO second round.
+1. All questions on team management, product management, agile practices.

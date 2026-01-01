@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Question Notes</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      display: flex;
+      height: 100vh;
+      background-color: #f4f7f9;
+    }
+    nav {
+      width: 280px;
+      background-color: #1a252f;
+      color: white;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    nav h3 {
+      margin-top: 0;
+    }
+    nav .topic-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #34495e;
+      padding: 0.4rem 0.6rem;
+      border-radius: 5px;
+      margin-bottom: 0.5rem;
+    }
+    nav .topic-name {
+      flex: 1;
+      color: #ecf0f1;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    nav .topic-name[contenteditable="true"] {
+      outline: none;
+      background-color: #2c3e50;
+      border-radius: 3px;
+      padding: 2px 4px;
+    }
+    nav .delete-btn {
+      color: #e74c3c;
+      font-weight: bold;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+    .add-topic-form {
+      display: flex;
+      margin-top: 1rem;
+    }
+    .add-topic-form input {
+      flex: 1;
+      padding: 0.5rem;
+      border: none;
+      border-radius: 4px;
+    }
+    .add-topic-form button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 0.5rem;
+      margin-left: 5px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    main {
+      flex-grow: 1;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .tabs button {
+      padding: 0.5rem 1.2rem;
+      border: none;
+      background-color: #ccc;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    .tabs button.active {
+      background-color: #3498db;
+      color: white;
+    }
+    .note-content {
+      display: none;
+      border: 1px solid #ccc;
+      background: white;
+      border-radius: 5px;
+      padding: 1rem;
+      min-height: 120px;
+      white-space: pre-wrap;
+    }
+    .note-content.active {
+      display: block;
+    }
+    .action-buttons {
+      margin-top: 1rem;
+    }
+    .action-buttons button {
+      padding: 0.5rem 1rem;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-right: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h3>Topics</h3>
+    <div id="topicList"></div>
+    <form class="add-topic-form" onsubmit="addTopic(event)">
+      <input type="text" id="topicInput" placeholder="Add Topic" required />
+      <button type="submit">+</button>
+    </form>
+  </nav>
+  <main>
+    <div class="tabs" id="tabButtons"></div>
+    <div id="tabContents"></div>
+    <div class="action-buttons">
+      <button onclick="saveCurrentTopic()">Save Topic</button>
+      <button onclick="exportCurrentTopic()">Export Topic</button>
+    </div>
+  </main>
+
+  <script>
+    const password = 'admin123';
+    let currentTopic = null;
+    const tabsTemplate = ['Tab One', 'Tab Two', 'Tab Three'];
+    let topics = JSON.parse(localStorage.getItem('topics') || '{}');
+
+    function addTopic(event) {
+      event.preventDefault();
+      const name = document.getElementById('topicInput').value.trim();
+      if (!name || topics[name]) return;
+      topics[name] = { 'Tab One': '', 'Tab Two': '', 'Tab Three': '' };
+      saveToLocalStorage();
+      updateTopicList();
+      document.getElementById('topicInput').value = '';
+    }
+
+    function deleteTopic(name) {
+      const confirmPwd = prompt('Enter password to delete topic:');
+      if (confirmPwd !== password) {
+        alert('Incorrect password');
+        return;
+      }
+      delete topics[name];
+      saveToLocalStorage();
+      updateTopicList();
+      clearTabs();
+    }
+
+    function renameTopic(oldName, newName) {
+      if (!newName || topics[newName]) return;
+      topics[newName] = topics[oldName];
+      delete topics[oldName];
+      if (currentTopic === oldName) currentTopic = newName;
+      saveToLocalStorage();
+      updateTopicList();
+      loadTopic(newName);
+    }
+
+    function updateTopicList() {
+      const topicList = document.getElementById('topicList');
+      topicList.innerHTML = '';
+      Object.keys(topics).forEach(name => {
+        const div = document.createElement('div');
+        div.className = 'topic-item';
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'topic-name';
+        nameSpan.textContent = name;
+        nameSpan.onclick = () => loadTopic(name);
+        nameSpan.ondblclick = () => {
+          nameSpan.contentEditable = true;
+          nameSpan.focus();
+        };
+        nameSpan.onblur = () => {
+          nameSpan.contentEditable = false;
+          const newName = nameSpan.textContent.trim();
+          if (newName && newName !== name) renameTopic(name, newName);
+        };
+
+        const deleteBtn = document.createElement('span');
+        deleteBtn.className = 'delete-btn';
+        deleteBtn.textContent = '×';
+        deleteBtn.onclick = () => deleteTopic(name);
+
+        div.appendChild(nameSpan);
+        div.appendChild(deleteBtn);
+        topicList.appendChild(div);
+      });
+    }
+
+    function loadTopic(name) {
+      currentTopic = name;
+      const tabButtons = document.getElementById('tabButtons');
+      const tabContents = document.getElementById('tabContents');
+      tabButtons.innerHTML = '';
+      tabContents.innerHTML = '';
+
+      Object.keys(topics[name]).forEach((tab, index) => {
+        const btn = document.createElement('button');
+        btn.textContent = tab;
+        if (index === 0) btn.classList.add('active');
+        btn.onclick = () => switchTab(tab);
+        tabButtons.appendChild(btn);
+
+        const contentDiv = document.createElement('div');
+        contentDiv.id = `${name}-${tab}`;
+        contentDiv.className = 'note-content' + (index === 0 ? ' active' : '');
+        contentDiv.contentEditable = true;
+        contentDiv.innerText = topics[name][tab] || '';
+        tabContents.appendChild(contentDiv);
+      });
+    }
+
+    function switchTab(tabName) {
+      const btns = document.querySelectorAll('.tabs button');
+      btns.forEach(b => b.classList.remove('active'));
+      [...btns].find(b => b.textContent === tabName).classList.add('active');
+
+      document.querySelectorAll('.note-content').forEach(div => div.classList.remove('active'));
+      const active = document.getElementById(`${currentTopic}-${tabName}`);
+      if (active) active.classList.add('active');
+    }
+
+    function saveCurrentTopic() {
+      if (!currentTopic) return;
+      const tabData = topics[currentTopic];
+      Object.keys(tabData).forEach(tab => {
+        const div = document.getElementById(`${currentTopic}-${tab}`);
+        if (div) {
+          topics[currentTopic][tab] = div.innerText;
+        }
+      });
+      saveToLocalStorage();
+      alert('Topic saved.');
+    }
+
+    function exportCurrentTopic() {
+      if (!currentTopic) return;
+      const tabData = topics[currentTopic];
+      let filename = currentTopic.replace(/\s+/g, '_').toLowerCase();
+      let content = '';
+      for (const [tab, text] of Object.entries(tabData)) {
+        content += `\n[${tab}]\n${text}`;
+      }
+      const blob = new Blob([content.trim()], { type: 'text/plain' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `notes/${filename}.txt`;
+      a.click();
+    }
+
+    function saveToLocalStorage() {
+      localStorage.setItem('topics', JSON.stringify(topics));
+    }
+
+    function clearTabs() {
+      document.getElementById('tabButtons').innerHTML = '';
+      document.getElementById('tabContents').innerHTML = '';
+    }
+
+    updateTopicList();
+  </script>
+</body>
+</html>
+Use tool like Micrometer Tracing, Zipin or openTelemetry
+you can then visual the flow(if 500 internal server error occured then it will not tell you where the
+system having an issue)
+Order -> payment -> Inventory
+span id: very specific for create order, take the payment and update the id
+** pass it across all microservices via headers
+managemnt.tracing.enabled: true
+management.tracing.sampling.probability: 1.0
+management.zipkin.tracing.endpoint: http://localhost:9411/api/v2/spans // run locally and 
+trace id and 
+
+@GetMapping("place-order")
+public String placeOrder(){
+	Span span = tracer.nextSpan().name("order-span").start();
+	try(Tracer.SpanInScope ws = tracer.withSpan(span)) { // this trace id is active right now
+		return "Order placed successfully";
+	}finally{
+		span.end(); // the span is closed automatically (via try-with-resources)
+	}
+}
+
+Q3 How do you ensure data consistency across Microservices?
+	Interview is testing:
+	Ans: will handle this by aim for eventual consistency, not strong consistency.
+	We achieve this using Sata patterns, event publishing, and compensation logic"
+	
+	
+	they have resiter for multiple tenant, 2_scheduler 1 0>
+	if any scheuler created for that tenant , it will add to local thread pool
+	it will read and start upgrading every where.
+	Debezium, change in postgress, we are trigeer and it push to kafka itself.
+	you have to enable Debezium, 
+	postgress to kafka, 
+	Change data capture , next poller running change the time stamp
+	retention period for 1 month.
+	TTL we have.
+	input all the data there , 
+	
+==========================================================================	
+	Jager is based on the open tracing,( Open TRacing Registry),
+	
+	// generating of the traces and prapogating it to the next  service
+	public RestTemplate restTemplate(RestTemplateBuilder builder){
+		return builder.build();
+	}
+	
+	docker-compose.yaml
+	version:"3.3"
+	services:
+		jaeger-alinone:
+			image: jaegertracing/all-in-one:1.25
+			ports:
+				- 6831:6831/udp  // udp port
+				- 6832:6832/udp
+				- 16686:16686	// tcp port // it's use as a UI
+				- 14268:14268			// accepting the request
+	UI Can be access like this, localhost:16686/search
+	 property such that the aplication then sends the traces to this particular interpreter
+	 application.yaml
+		jaeger: // also verify how much time each service will take
+			http-sender:
+				url: http://localhost:14268/api/traces
+				
+				root span id, parents span id, (first service both parent root and parent span id is
+				same)
+				traceid :currentspanid: parent spanid
+				
+	Yes, if you're using OpenTelemetry starter + RestTemplate, it automatically injects context headers
+	User Micrometer for matrix and jager for tracing(via open telemetry)
+		
+	use interceptor , corelation id and token id... 
+	like:
+
+	php-template
+	Copy
+	Edit
+	traceparent: 00-<traceId>-<spanId>-01
+				If we do that only one instnace of this bean, 
+				@Cofiguration
+				public class RestTemplateConfig{
+					@Bean
+					public RestTemplate restTemplate(){
+						return new RestTemplate();
+					}
+				}
+				controller
+					restTemplate.getForObject("htt:....");
+				
+	Micrometer (metrics)
+	Prometheus (metrics backend, optional)
+	OpenTelemetry SDK (for tracing)
+	Jaeger (tracing backend)	
+	
+	 /* Transaction OutBox pattern */
+	 what is Trasanctional Outbox Pattern?
+		In case of saga, we have to reliably update the dataase & also send events.
+		We have to handle transactionality,
+	 when to use?
+		when 2 phase commit is not option, where you can persister, 2 phases , 2nd phase u have to 
+		roll back the transaction.
+		When we have one source to persist/push/publish data
+		only publishing message fter commiting to db
+		
+	 case study: Notification as a service
+		sms , email and events publisher , independly add notification
+	 Challenges/limitations
+		Might publish the event more than 1. // start not maintain, i haen't not send let me resend
+		Howvever use Queing , don't worry, it sould be idempotant, you have to track the mesage id to 
+		avoid the duplicate.
+	 
+	 @Lookup annotation is used to perform method injection, specifically for scenarios where a dependency needs to be retrieved dynamically from the Spring container.
+	 
+	 @Configuration spring creates a CGLIB proxy of the class to ensure singelton semantics of @Bean methods.
+	   // its has to create configuration bean. it load at the time of startup.
+	 CompletableFuture internal working:
+		If multi core, internally uses thread pool executor, single core it's uses forkjoin
+	 
+	 
+	 
+	 security:
+  roles:
+    admin: FULL_ACCESS
+    user: READ_ONLY
+    guest: LIMITED
+--------------------------
+
+import org.springframework.boot.context.properties.ConfigurationProperties;
+import org.springframework.stereotype.Component;
+
+import java.util.Map;
+
+@Component
+@ConfigurationProperties(prefix = "security")
+public class SecurityProperties {
+    private Map<String, String> roles;
+
+    public Map<String, String> getRoles() {
+        return roles;
+    }
+
+    public void setRoles(Map<String, String> roles) {
+        this.roles = roles;
+    }
+}
+
+step 1 /auth -> requesting for login, csrf excluding that
+
+
+Three thing we have here header + payload + signature.
+JWT Utils -> generate token , setting subject, username or multi tenant, claim("roles",)(or validation)
+issued when is date and epiry, signwith // signature , is secrete key , 
+
+subject and you want to validate expirty time 
+without secrete key you can't parse, parseClaims.
+
+JWTFilter -> Once per request filter.
+
+SEcurityContextHOlder.getContext().setautentication(authtoken); if security context role of admin else 
+we can use own annotation or use has role.
+
+1. again ask to call
+2. return a refresh token, refresh token for 7 days, refresh given temporary and refresh token 
+
+@GetMapping("/me")
+public String getCurrentUser(@AuthenticationPricipal -> user able to get all the details may be we know the tenant name.
+
+	
+	
+	
+migrate mogodb to sq.
+will create console based application, create command line , we should create ETL jobs.
+
+How will you improve the more time.
+
+Q which most challenging , problem you have faced in your.
+Ans 
+
+fraud transaction: how do you identified, it's fraud transaction, you have to do two factor 
+authentication, if it's transaction large amount, 2 factors authentication done.
+Payment gateway is doing: How will you detect fraud transaction, 
+for this JPMM, java rules engine, we can apply rules.
+	rule engine more powerful in kafka , event driven system, apply in kafka stream , push to end topic
+	and reject on the fly.
+	
+1. ratelimiting implemented with distributed transaction, by redis.
+2. 
+
+poligoat - java scala ,no de js rest,
+additional : look forward to high performing culture
+TDD, CI/CD, contrational protocol, devops, makers mindset
+
+tech stack change: 
+
+1. coding assignment, problem, copile freefall the error. well tested code need to write
+2. code paring round, either given the extension of the code , refactor the code.
+3. tech debt round: prepare and understanding about primary understanding tech 
+4. Final, fitment kind of round, consulting skills, alternate tech stack.
+-------------------------------------------------------------
+Postgress:
+select sepcs -> ' cpu' as cpu from products
+postgress -> Use ->> to extract text
+++++++++++++++++++++++++++++++++++++++
+
+
+
+
+	
+	

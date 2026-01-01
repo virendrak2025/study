@@ -1,0 +1,109 @@
+1. How did you worked on some project failures and how did you overcome/resolve that situation ?
+2. As a lead, what business process you have been involved in identifying and resolving that issue ?
+3. What precautionaly measure you have taken so that similar issue should not happen in future ?
+4. From the below json how to return false if name or email is not available else return true -
+
+String[] array = "
+                {
+                "name" : "abc",
+                "email": "test@abc.com",
+                "id":1}
+                ":"
+				}
+
+5. What is the purpose of API gateway in microservices ?
+6. In which scenarios, you have used CompletableFuture ?
+7. What is difference between runAsync and supplyAsync method of CompletableFuture ?
+8. How did you decided in your project that which design pattern should you use in your project ?
+9. How you are communicating between the microservices ?
+10. What is difference between RestTemplate and FeignClient ? RestTemplate -> Spring boot 3 -> RestClient
+11. How did you checked and improved the performance bottlenecks of your application ? What tools have you used ?
+12. How FeignClient works internally ?
+13. In which scenario, you should use RestTemplate or FeignClient ?
+14. What is Circuite breaker design pattern in MS ?
+15. New features introduced in java 8, 11 and 17 ?
+
+================
+sail point -- 45 min
+Q how many ways we can achieve abstraction.
+Q types of injection
+Q gang of four -> 
+Q constructor vs setter and field injection injection, one more Method injection by @Lookup
+Q target if , find out
+-----------------------
+virendra khade me  - sail point
+1. security related questsions.
+2. while generating token, what kind of precaustion should you taken
+3. how to maintain security in microservices.
+4. 
+
+
+
+14+ years of enterprise software development experience with proven expertise in full SDLC—from requirements gathering to deployment—across Banking, Finance, and Retail domains.
+Extensive hands-on experience in modern Java tech stack, including Java 11/17, Spring Boot, Microservices, JPA, Hibernate, Kafka, Redis, and RESTful APIs. Adept at designing scalable cloud-native solutions.
+Cloud-native application development expertise on AWS, including services like Kinesis, SQS, SNS, DynamoDB, and RDS. Also familiar with Azure cloud implementations.
+Technical leadership and architectural ownership of large-scale platforms across multiple geographies. Acted as Solution Architect aligning business goals with scalable and secure technical solutions.
+Strong exposure to DevSecOps practices, including implementation of static code analysis tools (e.g., SonarQube), resulting in reduced vulnerabilities and improved code quality.
+Demonstrated success in onshore/nearshore roles (Mexico, London, Chicago), enhancing global collaboration, knowledge transfer, and cross-cultural delivery.
+Delivered greenfield projects from scratch multiple times, leading requirement analysis, design, POC development, and final deployment.
+Deep domain knowledge with 5 years in Banking/Finance and 6+ years in Product-based Retail, delivering secure, customer-centric, and performance-optimized applications.
+
+
+
+Deep domain knowledge with 5 years in Banking/Finance and 6+ years in Product-based Retail, delivering secure, customer-centric, and performance-optimized applications.
+
+---------------------------------------
+@preAuthorize("hasRole("ADMIN") // evaluate the expression before the method executetd
+@postAuthorize("hasRole("ADMIN") // evaluate the expression after
+Q Do you kow how we can write the unit test for spring security?
+Ans. we can use @WebMVC test along with the @mock mvc, whenever support we want to fetch any api,
+mockMvc.perform, and then just get of that url and expected and status.
+this is the way we can do for authorize user.
+- suppose when you want to test for unauthorize user
+Ans. status.isUnauthorized // that way we can do that ????
+Q. which version of spring boot using right now 2.7?
+Ans. 3.0 // we have started working.
+java spring 3 support with java 17 or higher version of java.
+Q Why spring boot over spring mvc?
+Ans
+1. autoconfigure, spring boot automatically configure based on the classpath
+it's removed lots of boilder plat code no need to add complex xml 
+2. spring boot included the embededd server, we don't need war file for external server
+3. starter dependency are there , for example spring boot starter web, security or test.
+we don't have to think its dependent library, it's automatically managed and download the reuqired jar
+4. it has feature actuator  and all, health checks matrix can be done out of the box.
+we don't need to go out side.
+5. Also Integrated very well with docker, kubernetese and support ci/cd pipeline.
+ support cloud related microservices.
+
+Q what is dependency injection
+Ans. Dependency injection is inject dependency in to the classess
+example, 1. constructor 2. setter 3. field injection and all is there
+IOC is the inversion of control, it manages the life cycle and dependecies of the bean
+we have a BeanFactory and ApplicationContext, so these are the two IOC container we have .
+Basically spring scan all the class which are marked with @Component, @service, @repository
+or controller etc.
+it create a bean out of that, those classes.
+whatever classes, use for creating bean, injecting bean dependency, life cycle, callback and 
+managing the scope.
+
+Q RestController and Controller difference?
+Ans. RestController -> @controller and @ResponseBody, specialized form of controller
+@Contoller normally return a viewname and all that is resolved by viewresolver futuer it rendar the html page
+
+Q whati s Response Entity
+Ans. Whenever we want to send the resonse from the controller then we used it
+we can customize the http resopnse with httpstatus , header and body. 
+whenever success or created 200 ok , 201 created
+header location, content type, 
+
+Q. in which principle push and pull in kafka.
+Ans. kafka work on pull, store the message publish by producer.
+kafka server , consumer need to pull the messages.
+1. fire and farget strategy- if data is not critical
+2. retri
+
+1. future vs completablefuture
+2. 
+
+

@@ -1,0 +1,58 @@
+1.            Java memory model
+
+2.            What is the approach to allocate memory to an application, so that it does not run out memory
+
+3.            What are the command line arguments to allocate memory
+
+4.            Practical implementations of Observer , Chain of Responsibility principle, MVC pattern in Spring framework and Java.
+
+5.            If DB performance is low ,what should be approach to improve it.
+
+6.            What type of Indexing should be used(follow up to Ques#5) -Hash based or Binary tree based
+
+7.            If an application terminates without providing any error message, what will be the approach for RCA
+
+8.            How to analyze thread dump(follow up to Ques#6) , what tools to use
+
+9.            How to manage transactions involving multiple microservices
+
+10.         DB design patterns for microservice
+
+11.         What will be approach if we have to use single database in microservice(follow up to Ques#10)
+
+12.         If there are 2 microservices and first is calling the second .If the second microservice is down what should be the approach in this case.
+
+13.         Backend for frontend versus API gateway pattern
+
+14.         If we have two production deployments and there are 2 different issues in those two environments. What will be approach using Git?
+
+15.         If there are 2 maven dependencies both in turn depend on a dependency which is conflicting. What will be the approach to find such conflicts and how to resolve them.
+
+16.         Which containerization tools have you used
+
+17.         What is CI/CD
+
+18.         How to deploy applications on Kubernetes cluster using Jenkins(follow up to Ques#17)
+
+19.        low coupling and high cohesion. What do you understand by this?
+
+20.        MVC pattern
+
+
+
+
+
+TVH:
+
+Project Dicussion
+Roles & Responsibility
+Life cycle of Get Api
+Request Dispatcher
+Design Patterns, Singleton, Factory, Builder, Composite Pattern
+Solid Principles, Singleton, Open-closed, Liskov(Example)
+Java7 and Java8 main difference, examples, streams, features Java 17
+Different HTTP status codes aware
+Inheritance and Composite(example)
+Junit code coverage(Example), SonarQube
+Abstract, Interface(explaination with example)
+

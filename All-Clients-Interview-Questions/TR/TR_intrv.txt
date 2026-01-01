@@ -1,0 +1,609 @@
+.About my current project, whole in and out flow.
+2.SOLID principles and other principles if we are using.
+3.Microservices pattern and communication between services.
+4.Any design pattern which we are using in project.
+5.Core Java 8 -Stream APIs
+6.About sql programming experience.
+7.Deployment strategy in the project.
+8. client escalation handling practices.
+9. Messaging middleware -like kafka and Other MQs
+10.Collections framework in java
+11. Service discovery and Authentication, authorization in microservices.
+
+ 
+
+Once scenario...if client asks for some Hot fix..how will you manage it
+
+as a manager...
+
+***
+ntro
+
+why java8 and features
+
+terminal operations of stream
+
+immutable class
+
+singleton class, problem when deserialisation
+
+solid principles
+
+why miscroservices
+
+default port, how to change
+
+collections used in project
+
+arraylist vs linkedlist ,when to use which
+
+why there is only only abstract method in FI
+
+mapping scenario in jpa(one to may , manytomany)
+
+how to change db from mysql to mongodb
+
+when to use relational and non relational db
+
+design patterns
+
+load balancing
+
+mockito annotations
+
+overloading vs overriding
+
+immutable object in java
+
+why string is immutable
+
+Dependency injection, different ways of DI, which one is best
+
+Primary and qualifier annotations
+
+Diff between controller and rest Controller
+
+Purpose of response body annotation
+
+Commonly used annotations
+
+Why to use logging, which logging framework u hv used
+
+Which CI CD tools u hv used
+
+
+
+******
+
+nteger.MAX_VALUE+1 output
+
+2 solid principles
+
+2 design principles
+
+2 challenges
+
+java streams question
+
+draw 2D geometrical shapes
+
+race conditions and how to avoid them
+
+issues with singleton design pattern
+
+can singleton instance be dependent on prototype instance
+
+how to implement spring security( jwt and openIdConnect)
+
+how to schedule tasks in spring
+
+ 
+
+these are client interview questions
+
+*******
+
+201 status code
+sam interfaces why it introduced
+java 8 features
+default in interface why it introduced
+can we override http status how
+how to make custom exceptions
+global exceptions
+security
+method level security
+oAuth security
+primary key, forign key, unique key, composit key
+how to delete a record if forign key is therein table
+what is grant and synonym
+what are request methods
+diff between soap and rest
+how to call different applications services
+features of hibernate newly added
+how can we manage different roles permission
+
+
+*****
+About past project and roles & responsbilities
+hash code and equals method
+hash collison
+default in interface why it introduced
+terminal and intermedialte operations of stream
+internal mechanism of arraylist and linked list (like capacity and load factor)
+memory management in java and newly added features in java 8
+java 8 streams, functional interface
+MAP changes that are introduced in java 8 
+asked about aws services like EC2,S3 and CI/CD
+programming questions: (using streams)
+find the names that are starts with some letters
+find only the duplicate elements in a list
+
+
+*******
+
+1. Previous project, roles and responsibilities?
+2.What all the design patterns you used?
+3. Optimistic and pessimistic locks?
+4. Reverse numbers, without using temp variable?
+5. SQLUser. 
+UserId  Username   CarsId
+1         U1         C1
+1         U1         C2 
+2         U2         C3
+
+ 
+
+Cars
+CarId identification
+C1      111
+C2      222
+C3      333
+
+ 
+
+If we have table structure like above: get users having more than 5 cars
+
+ 
+
+6. "welcome to java" - find first repeated character using Stream functions
+
+ 
+
+7. javascript output for below:
+var a = ‘12’;
+
+ 
+
+var b = 12;
+
+ 
+
+console.log( a == b);
+
+ 
+
+8. points to consider during code review?
+
+ 
+
+9. transactions in hibernate
+
+ 
+
+10. spring security authentication and authorization
+
+ 
+
+11. how to analyze memory leaks
+
+ 
+
+12. java concurrent package
+
+ 
+
+13. How to estimate a user story? How to resolve conflicts in team?
+
+
+
+***
+
+1. Given an array find the pair whose sum in equal to k.
+2. java 8 improvements
+3. stream question
+4. interface changes in java 8
+5. what is the use of default and static method in java 8.
+6. serialization and deserialization
+7. design pattern used in the project
+8. builder design pattern and use case 
+9. spring di and ioc
+10. spring annotation
+11. different bean scope
+12. spring security question
+13. spring boot advantages
+14. microservice question(service discovery, fault tolernce)
+15. design pattern in microservice
+
+
+
+******
+Java Basics and Java 8 features
+Functional Interface and can functional interface extends another interface 
+Default methods and its use
+Str s1 = "abc"  Str s2="abc"   s1==s2 ?
+Beanfactory and FactoryBean
+When you direct class instantiation is preferred over dependency injection
+Dependency Injection 
+Types of Autowiring 
+Different ways in which bean can be initialized
+Spring Core vs SpringBoot
+Scrum events 
+What motivates you
+
+*******
+past projects ,
+
+JVM infrastructure 
+
+Java 8 Streams , parallel processing 
+
+Java 8 Streams problems 
+
+Spring core vs spring boot 
+
+spring boot annotations 
+
+put vs post 
+
+Inheritance exception flow 
+
+spring core life cycle 
+
+Design patterns used in past project 
+
+microservices used design projects 
+
+spring boot advantages
+
+hibernate one to many relationships
+
+*******
+Java 8 feature like Stream API , optional class
+how to manage logs in microservices
+Java Collection question
+use "departmentList" to find the number of employees accros the department whose salary greater than 1000 and sort them by their salary.
+class Employee{
+
+    String name;
+
+    double salary;
+
+    Department dept;
+
+}
+
+Class Department{
+
+    String deptName;
+
+    List<Employee> emps;
+
+}
+
+List<Department> departmentList =  departmentRepo.findAll();
+
+ 
+
+ 
+
+Microservice Architecture
+Why java uses the concept of the string literal?
+What is the difference between idempotent and safe HTTP methods?
+What do you understand by Dependency Injection?
+What are the bean scopes available in Spring?
+Explain Bean life cycle in Spring Bean Factory Container.
+SOLID principle 
+
+
+
+*******
+1.Previous Project
+2.Which spring versions were used
+3.Spring boot annotations I have used
+4.JWT Token
+5.Exception Handling in SPring boot application
+6.What java 8 features I have used before
+7.Write a controller class for the foll functionalities:
+    a.save employee details
+    b.get one of employee detail
+    c.delete one of employee detail
+    d.update one of employee detail
+8.add 1 to 100 using stream api
+9.Difference between sql ans nosql
+10.spring cloud 
+11.How will you debug in multiple microservices?
+12.Dependency Injection when 2 classes have the same name
+
+
+*******
+
+Thomson Reuters-
+
+1. What is need of Wrapper classes like Integer, when we have primitive data types like int, float etc.?
+2. What was the need of making String immutable?
+3. How to secure microservices?
+4. How to validate requests?
+5. How to validate Requests before business logic?
+6. What are interceptors?
+7. Difference between @ Component, @Service, @Repository & @Controller?
+8. Difference between @RestController and @Controller?
+9. Difference between 401 and 403 Http status codes?
+10. What is Second level cache?
+11. Diff between Singleton scope and Request scope in bean?
+12. How microservices communicate internally?
+13. What are cursors?
+14. Have you ever analysed heap dump or thread dump?
+15. How do you store passwords?
+16. Which algorithm is used for encryption?
+17. What are Stored procedures?
+18. Difference between relational database and non-relational database.
+19. How to fetch data from parent table without child table records?
+20. Write query for finding second highest salary.
+21. Write query for finding sixth highest salary.
+22. Write a query to Print customer name and total orders of customer, group by customer name, where total order >30 from below table -
+
+T1 - Customer
+
+id, name, orders, orderDate
+
+1, ABC, 34, 2022-09-15
+
+2, XYZ, 35,2022-09-16
+
+3, ABC, 37,2022-09-17
+
+4, DFG, 40, 2022-10-15
+
+
+
+
+****************** 27-01-2023*****
+
+1. Java 8 feature like Stream API , optional class
+2. how to manage logs in microservices
+3. Java Collection question
+4. use "departmentList" to find the number of employees accros the department whose salary greater than 1000 and sort them by their salary.
+
+class Employee{
+
+    String name;
+
+    double salary;
+
+    Department dept;
+
+}
+
+Class Department{
+
+    String deptName;
+
+    List<Employee> emps;
+
+}
+
+List<Department> departmentList =  departmentRepo.findAll();
+
+
+
+
+
+1. Microservice Architecture
+2. Why java uses the concept of the string literal?
+3. What is the difference between idempotent and safe HTTP methods?
+4. What do you understand by Dependency Injection?
+5. What are the bean scopes available in Spring?
+6. Explain Bean life cycle in Spring Bean Factory Container.
+7. SOLID principle 
+
+
+			***14-02-2023***
+
+
+
+1.Difference between factory  abstract factory design pattern in java
+2. Explain Java 8 features stream api , lambda
+3. difference  concurrent hashmap and hashtable
+4. shallow copy and deep copy
+5. create rest api to get no of employee by id 
+6. serialization (serial uid)
+7. Explain project architecture 
+8. jpa entity class(orm mapping)
+9. annotation @qualifier @primary  
+10. different between @pathVarialble and @pathParam  
+11. Difference between fail fast and fail safe 			
+
+
+*****************************
+
+TRI-HIQ (1st round)
+
+1    Find the employeeId of "Charlie" from a map using Java Streams Api.
+   Map<Long, String> employees = Map.of(
+           123L, "Alice",
+            124L, "Bob",
+           125L, "Charlie"
+   );
+
+2. Find the employee having highest salary - sql query
+3. functional interface
+4. Java 8 features
+5. Working of hashmap and hashset
+6. exception, try-cach and finally block
+7. checked and unchecked exception
+8. difference between interface and abstract class
+9. Can we rethrow exception
+10. How do two microservices communicate
+11. serialization
+12.Write Controller class having delete and post method
+13. Can we override equals method in interface
+
+—----- 2nd round
+
+1. Introduction
+2. Last project details
+3. Why Microservices and its benefit.
+4. Event driven microservice architecture
+5. How two Microservices communicates
+6. Find duplicate characters in a string
+Ex: String input = "Programming";
+Output:
+
+'r' = 2
+'g' = 2
+'m' = 2
+
+
+7. 
+	Input :  arr[] = {1, 2, 0, 4, 3, 0, 5, 0};
+	Output : arr[] = {1, 2, 4, 3, 5, 0, 0, 0};
+	Input : arr[]  = {1, 2, 0, 0, 0, 3, 6};
+	Output : arr[] = {1, 2, 3, 6, 0, 0, 0};
+
+	Collections are not allowed to use in coding
+
+8. If we have 3 Microservices, let’s say - order, payment and inventory.
+If order is getting placed but payment failed, how are you going to manage the transaction here.
+9. Spring boot annotation - component, controller, service, repository
+10. What will happen if we use service annotation instead of repositroy.
+11. If we have two bean with same name then how can Spring differentiate it.
+12. Thread safe singleton class
+13. Two overloading method, one has Object as Parameter and other has String. Call method by passing null, which method will going to call, object one or String one.
+
+14. Fail fast and fail safe
+15. Comparator and comparable and its use case for class sorting
+16. 
+
+List<String> parentList = Arrays.asList("Name1","Name2","Name3","Name4","Name5","Name6");
+
+for(String name : parentList)
+        {
+            parentList.remove(2);
+        }
+
+Output of this ? How to resolve error.
+
+17.  How can we save customer in database.
+
+
+*****************************
+
+TRI-HIQ
+epam evaluation round
+1. Introduction and last project details along with tech stack.
+2. How you have implemented microservices in your last project(communication,service discovery,
+    fault tolerance, database architecture design pattern)
+3. synchronus vs asynchronus communication in microservices and when to use which.
+4. Some rabbit mq question.
+5. RestTemplate vs Webclient(which is better and have you used webclient)
+6. Basic Reactive programming question(Mono, Flux)
+7. Find the second highest salary ( mysql as well as in java8)
+8. hashset internal working
+9. seralization question
+10. java 8 features
+11. filters vs interceptors
+12. spring annotation
+
+
+
+client round
+1. Introduction and last project details along with tech stack.
+2. Rabbit mq question(Retry,queue,exchanges).
+3. Have you face any problem related to rabbit mq like messages not being consumed from queue and 
+    how do you solve it.
+4. Microservices question.
+5. How you have managed distributed transaction in your last project.
+6. Microservice challenges.
+7. filter and interceptors and when to use filter and interceptors.
+8. Explain asynchronus communication in your last project and which messgage broker have you used.
+9. Let's say microservice1 is communicating with microservice2 is communicating with microservices3 and let say microservices3 failes than how you rollback microservice1 and microservice2.
+10. What things should you consider while designing microservices.
+11. How do you debug prod issue.
+12. Circuit Breaker design pattern.
+13. Spring security question(jwt,oauth2)
+14. java 8 features
+15. default method and static method in interface and why they have been introduced in java 8.
+16. Different sceanrio question on abstract method and default method
+    -> two interface have the same default method and i implemented in one class what will happen
+    -> two interface have the same abstract method and i implemented in one class what will happen
+    -> two interface method with the same static method and i implemented in one class what will happen
+17. Memory management in java(different memory level and garbage collector working)
+18. Eden space,old generation and young generation in garbage collector.
+19. Hashset and hashmap internal working and changes to hashmap in java 8.
+20. spring boot internal working and advantages.
+
+
+
+
+***************
+
+TRI-
+
+introduction
+write palindrome program
+have u worked on copyOnwrite and concurrentHashMap
+what are the spring annotations that you have worked.
+solid principals in depth with scenario questions
+why we need custom query in jpa
+What are the thing we need to take care while writing custom queries.
+what is transaction . have you used
+how you will update value , write put method for update 
+Have you worked on ORM
+How validation is done at field level , scenario question @valid,@min
+hierarchy of Exception 
+checked vs unchecked in depth
+@bean vs @component
+how will you throw exceptions 
+what are java 8 features
+what are streams. scenario question
+consumer vs supplier realtime example
+
+
+
+*****
+
+TRI-HIQ
+Epam internal evaluation
+-Introduction and last project details along with tech stack.
+-communication in microservices
+-logging in microservices
+-transaction management, How do you handle distributed transactions in microservices?
+-exception handling in spring boot
+-@bean vs @component
+-flow in rest api
+-Write controller class for method Page getPage(int pageNumber, String bookName) if there is no page found in book then return valid response code otherwise return the content of the page.
+-Given a numeric array, re arrange the elements to form a highest possible value. 
+Input int arr[] = {1, 34, 3, 98, 9, 76, 45, 4};
+Output is: 998764543431
+
+#################################
+-------------------TR client round------------------- For D2 Candidate 
+
+1] What is thread safe?
+2] can we decleare variable as thread safe?
+3] What is Exception
+4] Arrange char in string in sorted order
+String sortedStr = Arrays.stream(str.replaceAll(" ","").split("")).sorted().collect(Collectors.joining());
+System.out.println(sortedStr);
+5] Question on default and static method in interface
+6] Java 8 features
+7] Question on @Transaction
+8] How will you use transaction with spring data jpa
+9] Diff between JAP and Hibernet
+10] Question on SPring Data JPA
+11] Diff between Primary key and Unique key
+12] What is indexes in database
+13] What is store procedure
+14] What is trigger in database
+15] Question on functional interface
+16] Questions on Angular

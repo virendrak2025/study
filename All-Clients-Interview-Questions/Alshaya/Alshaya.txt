@@ -1,0 +1,97 @@
+1.            Java memory model
+
+2.            What is the approach to allocate memory to an application, so that it does not run out memory
+
+3.            What are the command line arguments to allocate memory
+
+4.            Practical implementations of Observer , Chain of Responsibility principle, MVC pattern in Spring framework and Java.
+
+5.            If DB performance is low ,what should be approach to improve it.
+
+6.            What type of Indexing should be used(follow up to Ques#5) -Hash based or Binary tree based
+
+7.            If an application terminates without providing any error message, what will be the approach for RCA
+
+8.            How to analyze thread dump(follow up to Ques#6) , what tools to use
+
+9.            How to manage transactions involving multiple microservices
+
+10.         DB design patterns for microservice
+
+11.         What will be approach if we have to use single database in microservice(follow up to Ques#10)
+
+12.         If there are 2 microservices and first is calling the second .If the second microservice is down what should be the approach in this case.
+
+13.         Backend for frontend versus API gateway pattern
+
+14.         If we have two production deployments and there are 2 different issues in those two environments. What will be approach using Git?
+
+15.         If there are 2 maven dependencies both in turn depend on a dependency which is conflicting. What will be the approach to find such conflicts and how to resolve them.
+
+16.         Which containerization tools have you used
+
+17.         What is CI/CD
+
+18.         How to deploy applications on Kubernetes cluster using Jenkins(follow up to Ques#17)
+
+19.        low coupling and high cohesion. What do you understand by this?
+
+20.        MVC pattern
+
+
+
+
+
+
+[Yesterday 01:38 pm] Ravikishore Chayanam
+
+Alshaya interview questions
+
+ 
+
+[Yesterday 01:38 pm] Ravikishore Chayanam
+
+Spring boot:
+1. Important annotations in spring boot. eg. Component, Service, RestController.
+2. How can we implement exception handling in spring boot?
+3. How can we distinguish configuration properties for different environments?
+4. Describe bean scopes in spring boot.
+5. Explain spring boot and it's features.
+6. What is swagger?
+7. Explain starter dependencies.
+8. Explain @SpringBootApplication annotation.
+9. What is dependency injection.
+
+REST APIs
+1. Which APIs are idempotent?
+2. Explain important HTTP response codes like 200, 201, 203, 403, 404, 500 etc.
+3. What is query param and path param?
+4. Difference between PUT and PATCH.
+
+Java and Java 8:
+1. Describe features of java 8.
+2. Streams API problems.
+3. Diamond problem rules in java 8.
+4. what is try with resources?
+5. what are marker interfaces?
+
+
+Design patterns
+1. Which design patterns do you know? Explain with example.
+2. Design patterns are used in microservices.
+
+Junit:
+1. Explain important annotations in junit4 and 5.
+2. what is the difference between @Mock and @MockBean?
+3. How can we avoid mocking repository class?
+4. What is spy?
+5. How to mock static methods?
+6. How will you test REST API? example using RestTemplate, HttpClientBuilder, wire mock.
+7. what is argument matcher? give an example?
+
+Hibernate:
+1. What are transaction isolations and propogations?
+2. What is optimistic locking?
+3. Explain lazy and eager loading.
+4. OneToOne and OneToMany differences.
+5. Explain creation of entity, repository and service classes.

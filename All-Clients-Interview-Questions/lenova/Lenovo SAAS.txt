@@ -1,0 +1,13 @@
+MicroServices:-
+How to write a API, question was abstract but the expecation was too in-depth technichal.
+How can we do inter service calls.
+DB per service, and shared DB, discusss in detail cons pros , what would you prefer.
+Synchronous vs asynchrounus, why and which would you chose on what consideration.(not exact same words but in a different words)
+How can you figure out if one of the micro service is not performance well, how you would debug and improve it.(Approach) Java:-
+How can you prevent a class to get inherited. KAFKA:-KAFKA vs Message Queue, which is better why.
+KAFKA in-depth question internals
+how can you set event can be read just once. MongoDB
+Mongo DB, how can you perform search on 2 difference fields.
+What are the cases you can completely skip SQL DB and can go for No SQL. Unit testing some scenario, how to test DB interation.
+some scenario, how to test other service interation.
+wiremockito None of the question were direct mostly were abstract. 50 minutes

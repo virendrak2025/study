@@ -1,0 +1,40 @@
+Security
+Understanding API Security. // sagar pudi(Lead software engineer)
+1. Panetration testing ??
+
+PC3 Privacy clasification level
+l1 , l2 , and l3( high sensitive)
+technical architect - LTI
+PC3 is the mandatory practice we should follow. Defining PC3 compliance, signification for organizations, 
+key standards and requirements
+Data privacy vs Data security(network side)?
+solution: Secrete manageger walkts
+CIA- confidentiality , integrity and availability
+	confidentiality : it make secrete
+	whatever you keep in secrete it should be available on time.
+	
+send message -> 
+	one ---------data ( if not part of data integrity)----------------- two
+	GDPR - 
+	PCI-DSS - 
+	HIPPA - health care
+	PC2 - bank
+We store certificate in keyvalts(hashi corp is a secrete wall), Internal tool also, 
+
+API Security Controls & Best Practices
+	API Security is not a one time fix. It's continous, layered strategy spanning 
+	from design to runtime
+	Secute by Design
+	Leas Privilege Access:
+	Defense in Depth:
+	Zero trust
+
+secrete, vulnerability scanning, we don't need to reinvent the whiile
+
+PC3- compliance - > end to end encryption.
+
+mtls is for internal security in microservies?
+kafka provide sasl , enryption algorithm, you don't have leak on message broker.
+always store secrete in the secrete manager or hashicorp
+	
+	

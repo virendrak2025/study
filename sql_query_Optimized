@@ -1,0 +1,78 @@
+SELECT DISTINCT OV.version_id                   AS VERSION_ID,
+                OFRSTS.channel_content_sts_name AS STATUS,
+                IC.name                         AS CHANNEL,
+                BO.base_offer_desc              AS HEADLINE,
+                OI.nfx_cd                       AS NFX_CODE,
+                OI.kmart_rewards_id             AS KRID,
+                OI.online_promo_cd              AS OPC,
+                OI.syw_offer_cd                 AS SYW_OFFER_CODE,
+                Date(OV.issuance_start_ts)      AS ISSUANCE_START_TS,
+                Date(OV.issuance_end_ts)        AS ISSUANCE_END_TS,
+                Date(OV.rdmptn_start_ts)        AS REDEMPTION_START_TS,
+                Date(OV.rdmptn_end_ts)          AS REDEMPTION_END_TS,
+                OFRTYP.offer_typ_name           AS DEAL_TYPE,
+                BO.amt                          AS AMOUNT,
+                BO.sec_amt                      AS POINTS_AMOUNT,
+                BO.amt_threshold                AS MIN_PURCHASE,
+                BO.min_redeem_points            AS MIN_REDEEM_POINTS,
+                OV.rule_id                      AS RULE_ID,
+                STR.rule_description            AS RULE_DESCRIPTION,
+                OV.version_channel_id           AS VERSION_CHANNEL_ID,
+                OV.offer_instance_id            AS OFFER_INSTANCE_ID,
+                OV.version_status_id            AS VERSION_STATUS_ID,
+                OI.base_offer_id                AS BASE_OFFER_ID,
+                CASE
+                  WHEN BD.version_id IS NULL THEN 'N'
+                  ELSE 'Y'
+                end                             AS BOOKMARKED,
+                OI.generate_cso_ind             AS GEN_CSO_IND,
+                BO.rdmptn_code_flow_ind         AS RDMPTN_CODE_FLOW_IND,
+                SRS.description                 AS RULE_STRATEGY_DESCRIPTION,
+                Group_concat(DISTINCT otp.touch_point_abbrv ORDER BY
+                otp.touch_point_abbrv ASC
+                SEPARATOR ', ')                 AS TOUCH_POINT_ID,
+                Date(OV.suspnd_start_ts)        AS SUSPND_START_TS,
+                Date(OV.suspnd_end_ts)          AS SUSPND_END_TS
+FROM   offer_version OV FORCE INDEX(primary)
+       INNER JOIN ss_targeting_rule STR
+               ON STR.rule_id = OV.rule_id
+       INNER JOIN offer_instance OI
+               ON OI.offer_instance_id = OV.offer_instance_id
+       INNER JOIN base_offer BO
+               ON BO.base_offer_id = OI.base_offer_id
+       INNER JOIN co COMP
+               ON COMP.co_name = BO.co_name
+       INNER JOIN issuance_channel IC
+               ON IC.channel_id = OV.version_channel_id
+       INNER JOIN or_ofr_sts OFRSTS
+               ON OFRSTS.channel_content_sts_id = OV.version_status_id
+       INNER JOIN offer_typ OFRTYP
+               ON OFRTYP.offer_typ_id = BO.offer_typ_id
+       INNER JOIN or_user_mst USER
+               ON USER.user_id = OV.create_user_id
+       INNER JOIN ss_rule_strategy SRS
+               ON SRS.rule_strategy_id = STR.rule_strategy_id
+       LEFT OUTER JOIN channel_content CC
+                    ON CC.version_id = OV.version_id
+       LEFT OUTER JOIN common_deal_center_content CD
+                    ON CD.offer_instance_id = OV.offer_instance_id
+       LEFT OUTER JOIN channel_content_key_catalog CCKC
+                    ON CC.catalog_id = CCKC.catalog_id
+       LEFT OUTER JOIN bookmark_details BD
+                    ON BD.version_id = OV.version_id
+       LEFT OUTER JOIN ss_variant_group_offer_version VGOG
+                    ON VGOG.version_id = OV.version_id
+       LEFT OUTER JOIN offer_instance_rdmptn_channel OIRC
+                    ON OIRC.offer_instance_id = OI.offer_instance_id
+       LEFT OUTER JOIN version_touch_point VTP
+                    ON OV.version_id = VTP.version_id
+       LEFT OUTER JOIN offer_touch_point OTP
+                    ON OTP.touch_point_id = VTP.touch_point_id
+WHERE  OV.version_channel_id IN ( 28, 24, 4, 8,
+                                  11, 25, 18, 27,
+                                  9, 22, 10, 7,
+                                  26, 21, 19, 5,
+                                  12, 6, 3, 13,
+                                  20, 17, 23 )
+GROUP  BY ov.version_id
+ORDER  BY OV.version_id DESC; 

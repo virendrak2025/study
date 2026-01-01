@@ -1,0 +1,190 @@
+Some additional Questions:
+---------------------------
+1. Explain SOLID Principle along with example.
+2. What are the ways to inject a bean in spring.
+3. What is sql injection and how you will prevent from it in our application.
+   (Basically about spring security related concerns)
+4. Authentication and Authorization related questions. 
+5. CRUD operations using REST and difference between POST,PUT and PATCH.
+
+
+
+1. release process - have you participate ever in any release trains?
+2. cross question on image2 : in case of dependency injection, which dependency injection would you prefer and why?
+3. how would you create your own immutable class?
+4. difference between this & super keywords
+5. difference between post and patch
+
+
+
+
+1. Introduction
+2. Difference between final, finally, finalize
+3. Difference between list and set
+4.difference between soap and rest
+5. Difference between encoding and encryption
+6. Oops concepts
+7. Method overloading and method overriding
+8. I was given 2 code snippets and asked to analyze if there is anything that's wrong with the code or if there is any other feature that i would like to add
+9. What are some of the possible security concerns that we might get in a Web Application
+10. How would I solve them
+11. What are the databases i have worked on
+12. Relational database example
+13 . What practice do i follow on a daily basis to align with the agile methodologies
+14. How i push my code
+15. If given a chance in the project how would I make an impact
+
+
+
+2.       What are the issues with this class.
+
+3.       What are the alternatives to auto wiring in Spring boot
+
+4.       If you want to implement logger how will do it
+
+ 
+
+Theoretical
+
+1.       Difference between list and set
+
+2.       Difference between final, finally and finalize
+
+3.       Main concepts of Object Oriented Programming
+
+4.       REST or SOAP webservices – Which one will you choose. What are the advantages of one over the other?
+
+5.       What other protocols can be used with REST apart from HTTP
+
+6.       Is REST stateful or stateless
+
+7.       What are the main SpringBoot annotations
+
+8.       Singleton scope vs Prototype scope
+
+9.       Annotations used for mapping relationship between entities
+
+10.   What are the Security concerns with processing secure data like PCI data
+
+ 
+
+Processes related
+
+1.       Explain about the SDLC being used in your current project
+
+2.       What internal Peer review process is followed
+
+3.       What will do as part of code review.
+
+4.       What is someone disagrees with your code review feedback, what will you do?
+
+5.       How would you prioritize your current work when you get production issues. What if the sprint work is also a priority?
+
+6.       What would you like to change in your current project.
+
+Why you want to work in a new team or project
+
+
+
+VCNP previous Interview Questions
+
+1.What are the roles and responsibilities in your project??
+
+2 Explain briefly about project??
+
+3.programs on arrays & matrices
+
+4.briefly explain about spring boot architecture??
+
+5. Spring mvc architecture??
+
+6.micro services flow
+
+7.need of micro services
+
+8. api gateway & service registry
+
+9.annotations in spring boot
+
+10.Ioc & singleton design patterns
+
+11.components and directives in angular
+
+12.hibernate relation ships
+
+13.jpa query questions
+
+14.what is the need of writing @Controller, @Service,@Repository.
+
+15.stereo type annotation
+
+16.internal working of ioc in spring boot
+
+
+*********
+
+1.Introduction&Roles& responsibilities of previous projects
+2.How to create webservice?What are the steps to be followed for RESTFUL webserivces?
+3.How to configure mysql data connection?
+4.How to monitor which query is executing via configuration file?
+5.Springboot security and implementation (scenario based questions)
+6.Design pattern (Singleton and factory)
+7.How to write the junit test cases for database?
+8.What will do as part of code review.
+9.If you want to implement logger how will do it
+10.How to handle data security in request
+11.Difference between encryption and encode
+12.JWT token
+13.Create data structure as per your choice, which will  contain Employee Id, Employee Name, and Employee Designation. 
+    1) Need to print all employee details, 
+    2)  Print only one employee details providing employee Number as input, and 
+    3) Sort the data structure in both ascending and descending order of employee id. All the above tasks need to be done via Java 8 - lambdas and  Streams.
+14.what is maven?why we use it
+15.Maven repositories(local,remote,centralised)
+16.How to reolve merge conflicts in git
+17.what are the steps to be followed for git commit?
+18.how to rollback previous commit in git
+19.java 8 features(lambda,stream,functional interface)
+20.Difference between abstract and functional interface
+21.abstract class vs interface
+
+
+*************
+
+1.Introduction & Roles& responsibilities of previous project
+2.What is @SpringBootApplication annotation?
+3.What will @EnableAutoConfiguration and @ComponentScan do?
+4.Difference between spring and spring boot.
+5.Life Cycle of bean
+6.What is RestTemplate
+7.What are the features of Java8.
+8.Intermediate and terminal operations of streams
+9.Some of the Functional interfaces in java8
+10.What is Function in java8
+11.What will garbage colletcor will do and explain it's process.
+12.Difference between throw and throws
+13.How set is not allowing duplicates?
+14.Difference b/w list and set
+15.Internal implementation of hashset
+16.Group by in sql
+17.Given an array with 0's and 1's. Sort the array in O(N)
+
+
+*************
+1 Abstract Class Vs Interface 
+2 How to create immutable class ?
+3 When to use abstract class and when to use interface? why ?
+4 What is transaction propagation ? - levels of propagation 
+5 What will stream do without terminal operation ?
+6 How does indexing work in database ?
+7 Types of Autowiring in Spring ?
+8 circular Dependency Questions ?
+9 Why do we need immutable keys in hashmap ?
+10 use of @OneToOne and ManyToMany Mappings. 
+11 what is underlying in Spring Data JPA ?
+12 How is spring boot auto configurable ? 
+13 Which data structure to use for use cases ?
+14 Implement abstraction with interface and abstract class.
+15 roles and introduction 
+16 Scenario based on @Qualifier
+17 Span id and Trace id question on microservice

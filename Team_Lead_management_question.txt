@@ -1,0 +1,47 @@
+Q. conflict resolution?
+ans. STAR - situation, task, action and result.
+Situation: Describing the context of the conflict.
+Lets say you have a two team members who disagree on the best way to approach a project.
+Thats the "situations". Next comes "Task". In this scenario, what would you say your task
+was as a team lead?
+
+Q. 
+Ans. one o one meeting.
+ - what challenges they are facing that are preventing them for meeting ?
+ - offer support and resources to help tehem overcome those challenges.
+ - if it's matter of work load, we might re-prioritize tasks or redistribute them among the team.
+ - we should give clear expectations, provide regular feedback and track
+ progress to ensure they stay on track moving forward
+ 
+Q. Tell me about a time you had to make a difficult decision with limited information?
+Ans. i can provide you with some real-time examples. one common scenario is when a critical bug 
+is reported in production, but the root cause is unclear. would you like me to elaborate?
+
+Ans. Task is to solve the issue with limited information. 
+Examine lok, matrics, traces. 
+
+unusual activity or configuration changes. 
+Collaboration can be crucial in these situations. positive outcome could be the 
+swift resolution of the bug, improved team collaboration, and deeper understanding of the system.
+
+**************************
+Real Time examples
+S – Situation
+Describe the context within which you performed a task or faced a challenge. Be specific and give enough background for the interviewer to understand.
+
+Example:
+"In my previous role as a team lead at XYZ Corp, our project delivery timeline was slipping due to resource constraints and shifting client priorities."
+--
+T – Task
+Explain your specific responsibility or role in that situation.
+
+Example:
+"It was my responsibility to reassess the project plan and ensure we met the key client deadlines without compromising quality."
+--
+A – Action
+Describe the steps you took to address the task. Focus on what you did, not the team or group.
+
+Example:
+"I re-evaluated the workload distribution, brought in a temporary contractor for testing, and organized daily 15-minute stand-ups to improve communication."
+
+

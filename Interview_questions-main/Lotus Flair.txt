@@ -1,0 +1,14 @@
+Lotus Flair
+1 technology stack
+2 restful api
+3 Error handling mechanism
+4 Resilience pattern - cicuit breaker, ratelimiting, 
+5 troubleshooting knowledge 
+6 authentication - OAUTH 2. 0 , JWT
+7 Cloud, AWS- sqs, sns
+8 dynamodb, cloud watch, redis
+9 TLS(SSL) 
+10 graphana,  phometheus data dob
+11 ci/cd pipeline
+12 knowledge on linux, kubernetes , docker
+=================================================

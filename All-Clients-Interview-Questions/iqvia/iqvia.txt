@@ -1,0 +1,24 @@
+1. Intro(Skill sets, previous project)
+2. Java 8 Features
+    - What is lamda expression?
+    - How to define lamda?
+    - What is Functional Interface?
+    - Purpose of functional interface
+    - What is Terminal Operations?
+    - What is stream API?
+    - is concurrency achive in stream APi
+3. What is API versioning?
+4. Ways of API versioning?
+5. How to configure the secondary level chache in hibernate?
+6. How to make sure data accurecy while using the secondary level chache?
+7. What is swagger? uses of swagger?
+8. How to pass the diffrent env properties while starting/runing application?
+9. What is transaction management?
+10. Which transaction management approche are prefering (declartive and programatic transaction management)
+10. How to hanle the exception in rest api?
+11. Explain the process to develop the get type endpoint (Explain from scratch)
+    - Which dependencies required?
+    - Properties file configuration
+    - Annotations
+12. What is actuator in spring boot?
+13. What is /health endpoint?

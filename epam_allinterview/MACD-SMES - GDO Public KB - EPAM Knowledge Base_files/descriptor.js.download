@@ -1,0 +1,204 @@
+(function () {
+    if (!window.lrefDescriptor) {
+        window.lrefDescriptor = {}
+    }
+    window.lrefDescriptor['onedrive-confluence'] = {
+ "baseUrl": "/plugins/servlet/lref/onedrive-confluence",
+ "key": "onedrive-confluence",
+ "modules": {
+  "adminPages": [{
+   "name": {"value": "OneDrive"},
+   "key": "admin-page",
+   "url": "/view?id=admin_page&provider=onedrive&bundle=onedrive-confluence"
+  }],
+  "dynamicContentMacros": [
+   {
+    "bodyType": "none",
+    "editor": {
+     "insertTitle": {"value": "Insert OneDrive Live Link Macro"},
+     "editTitle": {"value": "Edit OneDrive Live Link Macro"},
+     "width": "700px",
+     "url": "/view?id=conf_ref_link_macro_editor&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-file",
+     "height": "350px"
+    },
+    "featured": true,
+    "hidden": false,
+    "name": {"value": "OneDrive Live Link"},
+    "icon": {
+     "width": 80,
+     "url": "/static/img/onedrive/macro_ref_link.png",
+     "height": 80
+    },
+    "description": {"value": "Live Link to OneDrive file, folder or document"},
+    "outputType": "INLINE",
+    "categories": ["external-content"],
+    "parameters": [
+     {
+      "identifier": "c-ref_link-onedrive",
+      "name": {"value": "c-ref_link-onedrive"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "url",
+      "name": {"value": "url"},
+      "type": "string",
+      "required": false
+     }
+    ],
+    "key": "lref-onedrive-file",
+    "url": "/view?id=conf_ref_link_macro&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-file&c-ref_link-onedrive={c-ref_link-onedrive}&url={url}&page_id={page.id}"
+   },
+   {
+    "bodyType": "none",
+    "editor": {
+     "insertTitle": {"value": "Insert Embedded OneDrive Folder Macro"},
+     "editTitle": {"value": "Edit Embedded OneDrive Folder Macro"},
+     "width": "700px",
+     "url": "/view?id=conf_ref_children_list_macro_editor&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-files-list",
+     "height": "400px"
+    },
+    "featured": true,
+    "hidden": false,
+    "name": {"value": "Embedded OneDrive Folder"},
+    "icon": {
+     "width": 80,
+     "url": "/static/img/onedrive/macro_ref_children_list.png",
+     "height": 80
+    },
+    "description": {"value": "Content of OneDrive folder"},
+    "outputType": "BLOCK",
+    "categories": ["external-content"],
+    "parameters": [
+     {
+      "identifier": "c-ref_children_list-onedrive",
+      "name": {"value": "c-ref_children_list-onedrive"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "url",
+      "name": {"value": "url"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "limit",
+      "name": {"value": "limit"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "sort",
+      "name": {"value": "sort"},
+      "type": "string",
+      "required": false
+     }
+    ],
+    "key": "lref-onedrive-files-list",
+    "url": "/view?id=conf_ref_children_list_macro&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-files-list&c-ref_children_list-onedrive={c-ref_children_list-onedrive}&url={url}&limit={limit}&sort={sort}&page_id={page.id}"
+   },
+   {
+    "bodyType": "none",
+    "editor": {
+     "insertTitle": {"value": "Insert Embedded OneDrive File Macro"},
+     "editTitle": {"value": "Edit Embedded OneDrive File Macro"},
+     "width": "700px",
+     "url": "/view?id=conf_ref_preview_macro_editor&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-embedded-file",
+     "height": "400px"
+    },
+    "featured": true,
+    "hidden": false,
+    "name": {"value": "Embedded OneDrive File"},
+    "icon": {
+     "width": 80,
+     "url": "/static/img/onedrive/macro_ref_preview.png",
+     "height": 80
+    },
+    "description": {"value": "Preview of OneDrive file or document"},
+    "outputType": "BLOCK",
+    "categories": ["external-content"],
+    "parameters": [
+     {
+      "identifier": "c-ref_preview-onedrive",
+      "name": {"value": "c-ref_preview-onedrive"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "url",
+      "name": {"value": "url"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "width",
+      "name": {"value": "width"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "height",
+      "name": {"value": "height"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "fullwidth",
+      "name": {"value": "fullwidth"},
+      "type": "string",
+      "required": false
+     },
+     {
+      "identifier": "align",
+      "name": {"value": "align"},
+      "type": "string",
+      "required": false
+     }
+    ],
+    "key": "lref-onedrive-embedded-file",
+    "url": "/view?id=conf_ref_preview_macro&provider=onedrive&bundle=onedrive-confluence&key=lref-onedrive-embedded-file&c-ref_preview-onedrive={c-ref_preview-onedrive}&url={url}&width={width}&height={height}&fullwidth={fullwidth}&align={align}&page_id={page.id}"
+   }
+  ],
+  "generalPages": [
+   {
+    "name": {"value": ""},
+    "key": "user-settings",
+    "url": "/view?id=user_settings&provider=onedrive&bundle=onedrive-confluence"
+   },
+   {
+    "name": {"value": ""},
+    "key": "admin-settings",
+    "url": "/view?id=admin_settings&provider=onedrive&bundle=onedrive-confluence"
+   }
+  ],
+  "dialogs": [
+   {
+    "options": {"header": {"value": ""}},
+    "key": "dialog",
+    "url": "/view?id=dialog&provider=onedrive&bundle=onedrive-confluence"
+   },
+   {
+    "options": {"header": {"value": ""}},
+    "key": "picker",
+    "url": "/view?id=picker&provider=onedrive&bundle=onedrive-confluence"
+   },
+   {
+    "options": {"header": {"value": ""}},
+    "key": "creator",
+    "url": "/view?id=creator&provider=onedrive&bundle=onedrive-confluence"
+   },
+   {
+    "options": {"header": {"value": ""}},
+    "key": "uploader",
+    "url": "/view?id=uploader&provider=onedrive&bundle=onedrive-confluence"
+   },
+   {
+    "options": {"header": {"value": ""}},
+    "key": "sharer",
+    "url": "/view?id=sharer&provider=onedrive&bundle=onedrive-confluence"
+   }
+  ]
+ }
+}
+}())

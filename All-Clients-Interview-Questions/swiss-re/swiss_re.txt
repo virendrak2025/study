@@ -1,0 +1,109 @@
+
+
+. spring security with 0auth2 : implementation and grant types familiar with
+2. JWT token
+3. JPA relationships onetomany and manytoone in detail
+4. SOLID principles ( focus on maily open for extension and closed for modification)
+5. what are 4xx status codes
+6. how to restrict api to some roles
+7. How fault tolerance is implemented in detail
+8. Docker containers
+9. why to go for micorservices from monolith
+10.  Messaging for aysnc flow
+
+
+In Backend:
+Rest Api related Questions
+Hibernate vs JPA
+Spring Annotations
+In Frontend:
+Observable
+Guard
+Interceptor
+
+
+
+
+
+Past Projects
+
+How you handled security at REST API level
+JWT tokens
+Given to design a calculator project how would you design it High level design
+HTTP interceptors in angular
+Routing in angular
+how can we load modules in Angular.
+how to write custom queries in JPA
+how can we create relate two entities in spring boot- Mappings/JoinColumm
+What is Fetch type = LAZY in spring boot.
+
+
+***********
+Swiss Re Interview Questions:
+Previous Project Discussion (Detailed)
+Fetching and Mapping Strategies in Hibernate - Lazy Fetch
+OAuth flows - Authorization Role, Implicit and Client Credentials
+SOLID principles - Dependency Inversion
+Angular Http Interceptor
+Transactional in JPA
+ like 1
+
+***********
+
+
+
+
+previous Project related quns:
+
+Complete OAUTH 2 in depth discussion : almost 15 to 20 mins
+authentication and authorization flows are like
+implicit flows(Java script) and client credentials flow(microservices).
+SOLID principles : in depth(5 mins), with examples
+Kafka since i worked in my project : 5 mins
+Docker file: detailed about file, expected more than basics.
+CICD : basic questions.
+last qun : where do you think you can fit in the project ?
+
+
+************
+
+1.Past Projects
+2.How to create the rest api 
+3.What are interceptors in angular
+4.difference between lazy and eager initialization
+5.What is microservices
+6.what are profiles and how to use in project
+7.How to refresh the cache
+8.What is kafka and experience in kafka
+
+
+*******
+
+About past projects
+
+Indepth discussion about Oauth
+
+Rest Api status codes 4XX , Security in Rest API
+
+Jpa/hibernate annoatations
+
+JWT Security Configuration in Spring boot
+
+HTTPS vs HTTP role in Security
+
+Interceptors in security
+
+JWT flow
+
+
+************
+
+About past project role
+
+Client credentials flow
+how authentication happens in OAuth
+how to validate headers coming in from a request in springboot application
+Rest Api status codes 4XX
+Many to one and one to many mappings and strategy in hibernate
+How to set CORS in spring boot project
+

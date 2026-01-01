@@ -1,0 +1,63 @@
+Altimetix
+1. maven life cycle
+2. rebase and merge difference 
+3. virtulization and container difference
+4. type GC 
+5. What is a “stop the world” event?
+6. how you can verify logging, ELK stack  and other way around we can use like kibannna
+7. 
+
+
+Need to improve
+ - Microservices side  individual component (based on the altimetix feedback)
+ - cloud AWS
+ - docker , containerization check
+ 
+####################################################################
+Innominds
+ - which design pattern used in spring boot 
+ - 
+
+virtusa - Fiserv // kind of architect role
+1. how to secure request in rest api, like if sending virendra then how we can make sure we are getting right request
+	ans. as per my understanding implement in ApI gateway, like AWS api gateway it's there
+2. how to secure properties
+  spring cloud config, {cipher} JCE( java cryptographic extension), symmetric,assymetric way
+3. API Gateway responsibilities
+  - Rate limit
+  - Routing 
+  - Authentication and authorization
+  - Allow list deny list
+  - parameter validation
+  - protocol conversion
+  - validate request
+4. how to use kibana for logging, as i told him that i have used kibana
+5. minimum configuration for kafka.
+jdk8, zookeeper config, kafka config - download this
+
+
+####################################################################
+sailpoint
+- first round simple, ask list, set diff. SOLID principle
+- second round
+ 1. pushFirst, popFirst,pullFirst, pullLast  method need to implement
+ 2. User assign some role and it could be in a approval state with manager
+    - how we can design service api, users/{id} and other api  
+    - IF db then how we can manage
+
+
+####################################################################
+NetCracker - Rohan given an interview
+1. When atomic integer is present, is volatile keyword required.
+2. Does spring annotation behave the same when called in the same class
+3. How indexes workds internally
+4. program to identify whether string is palidrome
+5. what is exchange in rabbitmq
+6. dead letter queue in queue
+7. How will you deal with fast producer and  slow consumer
+
+####################################################################
+
+####################################################################
+####################################################################
+####################################################################

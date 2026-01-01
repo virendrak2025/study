@@ -1,0 +1,405 @@
+#########################################
+AGBT - Egencia
+#########################################
+ 
+1. Indroduction
+2. Previous project, roles and responsibilities.
+3. Data base tables creation and how to build a relationship b/w tables in RDBMS (ex: COSTOMER and COMPANY) and one to many relationship b/w tables
+	1. Entity -> @Entity , Nosql @Document called is a collection
+	2. flyway or liqubase migration script.
+	company customer one to many // FetchType.LAZY or FetchType.EAGER
+	@Entity
+	public class Order {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY) sequence, custom sequence, AUTO
+    private Long id;
+
+    @OneToMany(mappedBy = "order", fetch = FetchType.LAZY)
+    private List<OrderItem> orderItems;
+}
+4. Ways to acheive multi-threading in java?'
+Thread t = new Thread(() -> Sop); t.start(); 
+ExecutorService ex = Executors.newfix 
+ex.su
+5. Explain about Collection framework hierachey and whento use which collection?
+6. What is ThreadLocal in Java?
+7. What if we have prototype scope been as a dependency in Singleton scope bean in spring?
+8. How to acheive ordering of beans in Spring?
+	@Order(1) @Order(2) use in the component, @Priority(1), @Priority(2)
+9. Scenario based Circular depndency injection and how to solve. diff b/w constructor and setter injection?
+Solution: I)
+	@Service
+	UserService{
+		private final EmailService emailService;
+		public UserService(@Lazy EmailService emailService){ // this tell spring not to resolve EmailService immediately
+			this.emailService = emailService;
+		}
+	}
+	II) solution, use setter based injection
+	III) ApplicationContext or Object Provider
+	@Service
+	public class UserService {
+		@Autowired
+		private ObjectProvider<EmailService> emailServiceProvider;
+
+		public void registerUser() {
+			emailServiceProvider.getObject().sendWelcomeEmail();
+		}
+	}
+	
+10. What is @Compone, @Service and @Repository annotations and why we need those?
+Annotation	Type				Purpose					Special Behavior
+@Component	Generic 			Bean					Any Spring-managed component	None
+@Service	Business 			Logic					Business/service layer	Semantic clarity
+@Repository	Data Access Layer	DAO, interacts with DB	Exception translation support
+
+
+11. Benefits of Springboot and internal working of AutoConfiguration?
+@SprintBootApplication
+	@Configuration – Marks it as a source of bean definitions
+	@EnableAutoConfiguration – Enables auto-config based on classpath
+	@ComponentScan – Scans for beans and components
+
+	@EnableAutoConfiguration uses @Import(AutoConfigurationImportSelector.class)
+	this looks for META-INF/spring.factories	
+	org.springframework.boot.autoconfigure.EnableAutoConfiguration
+	Each Entry a class like
+	org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration
+Auto-config classes use conditional annotations like.
+	@ConditionalOnclass - Only loads if the class in on the classPath
+	@ConditionalOnMissingBean - Only load if a bean is not already defined // prevent bean duplication
+	@ConditionalOnProperty - Conditional on property value in application.properties
+	application.properties to customize behavior.
+
+12. How did to handle the exceptions in Springboot?
+@ControllerAdvice + @ExceptionHandler
+@ControllerAdvice 
+	public class GlobalExceptionHandler{
+	 @ExceptionHandler({UserNotFoundException.class})
+		public ResponseEntity<String> handleUserNotFound(UserNotFoundException ex) {
+			return new ResponseEntity<>("User not found: " + ex.getMessage(), HttpStatus.NOT_FOUND);
+		}
+	}
+	
+	II way 
+	@ResponseStatus(HttpStatus.NOT_FOUND)
+	public class UserNotFoundException extends RuntimeException {
+		public UserNotFoundException(String msg) {
+			super(msg);
+		}
+	}
+13. Advandategs of mMicroservices or diff b/w Monolith and Microservices?
+14. Diff b/w Onprem vs Cloud?
+15. Coding question as, Array [1,0,1,0,1] and seggregate the element of an array having all the 1's group to gether and what woud be the best swap to acheive like One swap or Two or Three and solution.
+
+**********************************************
+What we can do if spring taking longer than expected to start.
+Ans.
+ 1. Enable startup Performance Tracing
+	SpringApplication app = new SpringApplication(Main.class);
+	app.setApplicaionStartup(new BufferingApplicationStartup(2048));
+	app.run(args);
+	in yml file 
+	management:
+  endpoints:
+    web:
+      exposure:
+        include: startup
+		
+		http://localhost:8080/actuator/startup , it will show which beans took how long to initialize
+  2. Enable Details Startup logs , in property use debug=true // which condition were matched or not
+  useful to see heavy configuration(JPA , kafka , security)
+  3. use --trace with Spring boot CLI
+  4. use tool like Jvisualvm, JFR(java flight recorder) , spring boot DevTools .
+  5. Database connection & Migration checks
+		- HikariCP is waiting too long for connection
+		- Flyway or Liquibase schema migration is slow
+		- spring is retrying DB connection on app start up.
+  
+  
+Describe a situation where you optimized Kafka usage in your system. 
+What improvements did you make and why?
+How do you ensure consistency and reliability in inter-service communication?
+How do you approach ensuring high availability and fault tolerance in a distributed microservices setup?
+
+How Stream working internally.
+intermediate are lazy, 
+how DNS work internally. 
+correlation id // 
+microservices, transaction work, as a proxy method annoted proxy bean created which
+internally , isolation. 
+
+CQRS
+insert we have separate db
+read for reporting, no sql, frequently 
+1 CG -> real time database
+2 FD -> push to mongo db
+
+sql query, big qury, how do we monitor it will be , database grow,
+index are mapped normalized the table, exlain command and make sure, database partitioing.
+zuk for monitoring - zook listner it will give us time and explain plan.
+actuvator uses monitor.
+
+TreeMap uses internally working // treee map uses
+
+1. Rocket software // 62 package
+2. Ryzan technology
+3. 
+
+we have to check internet connection, next after 10 sec, now 1 minute 4 msg,
+however we keep the latest messages, instea of this you have to insert 4 records,
+kafka stream, concept like windowing, 1 minute window we aggregate the record,
+latest data we can put in the destination topic.
+instead of 40, will get the latest one , updated record.
+If you have large data, we can use AWS Flink, Kafka connect.
+
+big data store mobie history stored based on device id, who ever uses, 
+uses what up more will use advertize , only spark identify the data.
+spark will keep the result in inmemory, result will be red and can be manipulated.
+
+
+fink : data streaming and data api, we can do data streaming.
+
+Zookeeper doesn't not do the rebalancing, kafka broker will do the rebalancing.
+1 topic 10 participant, 
+consumer goes down, again rebalancing happened,
+2 cosumer group and two consumer . // offset manager, consumer offset internally topic
+broker is doing offset manager.
+
+we can have manual commit and autocommit, periodically it will commit.
+
+consumergroup_topic_scoere_offset
+
+offset 20, 10 record committed, 
+consumer, you are acknowleding manually, 
+
+producer have retry mechanism, in consumer we should enable retry mechanism.
+
+[#applications, #strict, #mainly, #floating-point, #strict.]
+[#mainly, #applications, #floating-point, #strict., #strict]
+
+API gateway for the any request but API gateway deployed in the kubernetese
+controller, ingress controller is knows the load balancer,
+ingress controller will handler
+Ingress check liveliness and readiness prob.
+Ingress controller load balancer by them self. Zull proxy before, before route 53.
+Deployment
+Rolling: 1, 2 instance goes down then another 
+canary deployement: some percentage up in one instance, kubernetese will take care, 20% route there
+then will terminate old instance. // that we have in the YAML format.
+horizontal pod.
+Blue/Green deployment: old(blue) and new instance(green), request goes to blue, health check is ready
+then, readiness problem, then sick term(signal termination), green rediness start terminating
+we need to configure gracefull shutdown time. now the green is ready all request goes to green.
+
+node -> pod(multiple container) // each container is individual instance.
+1 pod can be EC2 instance ,or one container may be a EC2 instance.
+
+reserved, spin the image and ingress controller, 
+
+Q you are working on migration service, we have to old and new. 
+one business user test successfully then it's deploy gracefully.
+Ans. 
+
+==============================================================================
+Q How to enable External configuration, spring cloud config@EnableConfigServer
+step 1
+@SpringBootApplication
+public class ConfigServerApplication { }
+In application.yml of config server:
+step 2 
+yaml
+Copy
+Edit
+server:
+  port: 8888
+
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/your-org/config-repo
+<dependency>
+  <groupId>org.springframework.cloud</groupId>
+  <artifactId>spring-cloud-starter-config</artifactId>
+</dependency>
+
+
+No redeployment for property reload
+/actuator/startup
+application name, config server name, pofile, config git url,	
+
+2. // @RefreshScope, latest bean will load // we got to know latest file loaded
+The @RefreshScope annotation in Spring Boot, specifically provided by Spring Cloud, 
+enables dynamic reloading of configuration properties for beans at runtime without requiring an application restart.
+3. webhooks we can also enable - forcefull 
+	optional: spring cloud bus we can use 
+
+Actuator:
+http://localhost:8080/actuator/configprops
+http://localhost:8080/actuator/beans
+http://localhost:8080/actuator/conditions
+http://localhost:8080/actuator/env
+http://localhost:8080/actuator/loggers
+http://localhost:8080/actuator/threaddump
+http://localhost:8080/actuator/heapdump
+http://localhost:8080/actuator/metrics
+http://localhost:8080/actuator/mappings
+
+--------------------
+API versioning
+1. URI versioning // we can use strangler pattern, when migrating it will be easier, 5 old, 10 new, when trying to convert new
+1. by header
+2. request query parameter
+3. url it self as a path parameter
+4. content-type, application/json
+5. URI versioning
+6. media type -> application/json; version=1.0
+ latest should be the latest one, 
+ 
+ CI CD stages: 6 stages
+	===============================================================================
+| Stage       | Purpose                                        | Example Actions                    |
+===============================================================================
+| 1. Checkout | Fetch latest source code from version control  | Clone repo, checkout branch        |
+-------------------------------------------------------------------------------
+| 2. Build    | Compile source code & resolve dependencies     | mvn clean install, gradle build    |
+-------------------------------------------------------------------------------
+| 3. Test     | Run unit & integration tests                   | JUnit, Mockito, Testcontainers     |
+-------------------------------------------------------------------------------
+| 4. Lint/Quality | Static code analysis                        | SonarQube, Checkstyle, PMD, SpotBugs |
+-------------------------------------------------------------------------------
+| 5. Package  | Create deployable artifact (JAR/Docker image)  | mvn package, docker build          |
+-------------------------------------------------------------------------------
+| 6. Publish  | Upload to registry (Docker/Maven)              | Docker Hub, JFrog, Nexus           |
+-------------------------------------------------------------------------------
+| 7. Deploy   | Deploy to environments (dev/stage/prod)        | Helm, kubectl, AWS CLI, Argo CD    |
+-------------------------------------------------------------------------------
+| 8. Notify   | Notify stakeholders or systems                 | Slack, Teams, Email, Jira integration |
+===============================================================================
+
+code freeze, sanity check, bug fixing and if agree with good regretion then only go for deployment, they schedule at particular time
+Continuous delivery, because they merge to production.
+Continuous deployment: automatically deployed.
+
+we add graphana all the things are passed.
+10 microsevices, if deployment is running, each of the server , how do you check with stages , how many completed , build , deployment completed.
+	1 quality gates failed then your build is filure.
+	How do you do rollback, change the previous version we can define.
+	
+CD: continuou delivery, something went wrong 1.5 to 1.4 again go back to 
+
+Q N+1 hibernate problem 
+Ans 
+1. @EntityGraph(attributePaths ={"items"}) // add join query and return only once, entity graph
+2. Fetch Join in hql
+3. @BatchSize(size = 10)
+
+
+High availability
+1. snap shot daily for recovery., current snap shot
+2. backup of data(pg dump or database dumpt) and snap shot
+3. replicas in multiple region.
+4. routing to AWS Rooute53, available other instances.
+5. 1 major instance 5 instance, other second region -1 instance running.
+6. yesterday or back up and restore.
+
+Not answer
+Cloud front - static content for images and video faster
+
+Q. Design a scalable API service that integrates with Coupa and handles 10,000 concurrent requests.
+- We can also go with AWS auto scaling policy
+- ALB Balances the traffic
+- Rate limiting and fault tolerance
+- push the message in kafka and use Asynchronouss way
+- Apache also have jetty for reactive program, use webclient for non blocking operation
+- use Cache based on the request
+- use redis + SQS boot performance and manage async processing.
+- caching Layer: use redis for frequently requested data to reduce network call to coupa API hits.
+
+
+
+**********************************************
+Q how to send user id to another service?
+Ans. We can use MDC(Mapped Diagnostic  context) is primarily used for enriching logs with contetual
+information like:
+- Request IDs / Trace IDs
+- User IDs
+- Session IDs
+- Service names
+- Correlation IDsr 
+
+Q. what is servie Template pattern?
+Ans. The Service Template Pattern is a useful design approach in microservices that helps streamline service creation. In microservices architecture, different services often share similar logic, like handling requests, responses, or security.
+ - automaticaly create a new project
+ - you don't have to do repeatable thing 
+ - it will be automatically generated
+
+Q. Epsilon GC?
+Ans. Epsilon GC is a no-operation garbage collector introduced in jdk 11.
+ - it does not reclaim any memory
+ - Memory is allocated as usual, but once the heap is exhausted, the JVM crashes with an
+	OutOfMemoryError.
+	--XX:+UnlcokExperimentalVMOptions -XX:+UseEpsilonGC
+	Use:
+	Memory footprint analysis, performance benchmarking, profiling memory leaks. Testing out of memory
+
+Q. Aggregator for value object in microsevices. what is difference 
+How would you model using banking services with aggregate and banking object.
+Step 1
+User, Account , Transaction
+
+step 2
+email , address, money
+3:
+as a aggregate route,, i can model transaction class then fund transfer.
+ You need to define a class who will be the aggregate and value object.
+ Q. what are the domain event and when they should used.
+ Ans. common operation, deposit and money one notification, 
+ we can identified, fund transfer, account creation event. during my domain any of 
+ the action create , i can generate the event. we can use Kinesis or kafka.
+
+Order(domain) -> shipping, shipping sub domain -> shipping transaction - parcel domain
+
+
+create a customer you can use for customer and shipping
+bounded with business and specific field too it. common
+
+amount paymeable , amount receivable
+payment, purchase details
+under this i can create order serivce , side car services shipment , notification service.
+you pay amount our inventory, you have payment gateway , analytics, how many sold ,
+you can have side car, dashboard or side car(notification)
+
+Amount receivable:
+	order, payment, shipment is bouned to order(), if no inventory no use of order.
+Amont payeable:
+	inventory, payment, warehouse management
+	
+order, shipment and notification // all are common.
+if one is not working we should not block process.
+
+order are down we can do payment.
+complete business allow busines.
+value object: value objects are imutabl, which means we can't mdify their propertis,
+it doesn't make sense
+Entities:
+Example two tpre entities. 
+	are this equals , they still two different reference, eventually they have unique id property
+
+
+
+
+seller also they ask him: why should you do that, 
+
+custome and seller(gst) details
+
+
+
+
+
+
+
+
+
