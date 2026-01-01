@@ -1,0 +1,35 @@
+CI/CD is the process of contineous integration and continuous delivery. In the current
+Organiztion, we have used GitHub as a source code repository. We have configured a
+Github webhooks to trigger a jenkins pipeline on every commit.
+Jenkins pipeline is setup with multiple stages:
+	1. Checkout
+	2. Build with unit testing, blackduck and check style
+	3. Code scan ( sonar)
+	4. Build stage Take care of static code analysis , unit testing and build
+		a. Image build
+		b. Image scan 
+		c. Image push
+
+	5. Test stage - running smoke and function tests on QA environment
+	6. Deploy stage - push artifacts to the registy, prepare deployment manifest and deploy on the cluster
+
+Q How do you handle secrets?
+Ans. Secret exists throughout the elivery lifecycle as aplplication secrets, credentials and other sensitive information should be secured, obfuscated, and governed.
+
+Q What is your deployment strategy?
+Ans. We generally used Blue-green deployment
+Initial version 34, load balancer , 
+Blue/Green deployment: old(blue) and new instance(green), request goes to blue, health check is ready
+then, readiness problem, then sick term(signal termination), green rediness start terminating
+we need to configure gracefull shutdown time. now the green is ready all request goes to green.
+
+	Q. What would you do if deployed app is faulty?
+	If something goes wrong, we have a rollback pipeline or we have strategy to rollback
+	
+	Q. Jenkins setup, backup and scaling up?
+Ans.  How do you take backups of jenkins, and how we can scale up and down, 
+Jenkins installation , we can do it by docker or by using the curl command.
+Jenkins setups on AWS, setup EC2 instance also have scailing group, predictive scailing will take care automatically scale, once the scaling rolling methodology. 
+Jenkins have .backup
+
+

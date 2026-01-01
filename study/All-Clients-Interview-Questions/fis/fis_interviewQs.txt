@@ -1,0 +1,9 @@
+1. Design a book parser that takes different kind of book format like json, csv and parses it.
+The design should be made such a way that it follows oop oattern and be flexible enough for adding new
+formats in future. Discussion around the design. 2.what is application context? types of application context in springboot.
+3. advantages of springboot over spring.
+4. How do customisation over springboot?
+5. annotations used for creating a api that takes requestbody and sends a response.
+6. solid principles and examples around it
+7. how to write junit test for an api that calls a service method? how to write test to checkif the service method is invocated.
+8. If user class implements createUser(), updateUser(), deleteUser() , is it not following SRP?

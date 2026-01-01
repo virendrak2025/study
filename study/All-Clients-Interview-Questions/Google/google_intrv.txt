@@ -1,0 +1,686 @@
+
+for me they asked java8,collections , spring annotations and scenario based questions like how can you find one query is executing slow in 1000's of query
+
+from one service we are getting late response, how you will find that service and how can you resolve or your approach towards issue
+
+your application is getting down at specific time every day... how can you find what might be the reason
+
+have you used any collections apart from Arraylist, hashmap, hashset , if yes, tell the real time scenario where you used in your project
+
+String str = "1110010101";        //output ->1111100000
+
+find the solution for above program
+
+cool that's all my experience with google 
+
+
+
+*****
+
+Google Interview Questions:
+
+
+1. What is the value of the following expression, and why?  
+    Integer.valueOf(1).equals(Long.valueOf(1))    
+2. Add missing part and optimize the code.
+
+public static void cat(File file) {
+
+
+
+   RandomAccessFile input = null;
+
+   String line = null;
+
+   try {
+
+       input = new RandomAccessFile(file, "r");
+
+       while ((line = input.readLine()) != null) {
+
+           System.out.println(line);
+
+       }
+
+       input2 = new RandomAccessFile(file, "r");
+
+       return;
+
+   } finally {
+
+           input.close();
+
+   }
+
+}  
+
+
+
+3. Count the number of words with length more than two. {"John","Cat","CAT","LOTUS","lOtus"}
+
+
+4. Use Collections to store them
+    Animals : n, k types
+
+
+5. Write unit test for given code:
+    int sum(int a, int b){
+      return a + b;
+    }
+
+
+6. Count the number o
+
+
+
+    Table1------|-------
+
+
+
+   ItemID  Sold
+
+
+
+   ------|-------
+
+
+
+   1     |  5  
+
+
+
+    2    |  4
+
+
+
+    2    |  3  
+
+
+
+    4    |  2
+
+
+
+    1    |  1     Retrieve list of items (ItemID,Sold count) with sold count more than 1.
+
+
+
+7. Given a sorted array and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order. You may assume no duplicates in the array.
+
+
+
+8. Input : ["india","china","russia","bangladesh","indonesia"]
+    Output : ["India","China","Russia","Bangladesh","Indonesia"]
+    
+9. String s1 = new String("EPAM");
+
+
+
+   s1.concat (" SYSTEMS");
+
+
+
+   String s2 = s1.concat(" INDIA ");
+
+
+
+   s1= s1.concat(" PVT LIMITED");
+
+
+
+   System.out.println(s1);
+
+
+
+   System.out.println(s2);
+    
+10. Table Empoyee : Empid, empname, salary, deptid
+
+
+
+   Nth highest salary?
+    
+11. interface A {
+     void test();
+     }
+
+
+
+   interface B {
+     int test();
+     }
+
+
+
+
+    public class C implements A,B {
+    }
+    
+12. Find the maximum product of two integers in an array
+
+
+
+   {4, 1, 2, 5, 3}            : (4,5)
+
+
+
+   {-5, 2, 4, 5, -6}        : (-5,-6)
+    
+13. SOLID Principles with examples.
+14. Functional interface.
+15. Static vs default method in interface
+16. Why String is immutable?
+17. Different annotations used in Unit testing?
+18. Is it possible to test private method?
+
+
+****
+
+Java 8-> Functional Interfaces and Lambda expressions
+
+Hashcode and equals contract
+
+Immutability
+
+how will you define your custom class as a Key
+
+String, StringBuffer and StringBuilder related questions
+
+Collections -> set, List, LinkedHashSet
+
+Comparable, Comparator
+
+Overriding, Overloading
+
+Autoboxing questions
+
+Exception Flow (They give some code snippet with try/catch and return statements in the flow and ask you to tell the output.)
+
+Few Easy Data Structure & Algorithm problems.
+
+Few Simple Coding problems.
+
+JUnit and littlebit on mockito
+
+
+
+******
+
+Hi All, my interview experience with Google
+
+types of Spring boot dependency injection and following questions on same
+
+immutable collections in java and concurrent HashMap and following questions
+
+java 8 interface diamond problem for default methods
+
+Given a list of integers =[1, 54, 64, 64, 67, 54, 78, 98, 87, 67] and find the first duplicate element using java 8
+
+problem solving string permutations
+input = “ABC”
+
+output = “ABC, ACB,BCA,BAC,CAB,CBA”
+
+Design patterns and given a scenario which DP you will use
+
+postgres sql vs Mysql which one you will choose for your application and why
+
+Unit test Mock vs Spy and scenario how you will mock database connection
+
+Left Join vs Right Join vs Full Join and real time scenario
+
+Clean code principles you follow in the current project
+
+
+******
+
+Google Interview questions:
+->previous project details and tech stack
+->final vs finalize vs finally
+->Hashmap internal implementation
+->overloading and overridding
+->can we overload and override static methods
+->what is immutability. how can we acheive custom immutability;
+->sort Map based on the value(integer)
+->find the character frequency on given string str="Karnataka is a ctiy"
+->->what is garbage collector
+->what is the difference
+
+
+
+string s="harish"
+String str1 = new String("harish);
+
+
+1)Find the first reapeating numberi n the below list using Java Streams {21, 43, 42, 21, 54}
+2)Difference between
+String s1 = “Hello”;
+String s2 = new String(“Hello”);
+
+
+
+3)Reverse the below string.
+    String s = “Freing”;
+4)Write a function to print the below pattern:
+    pyramid pattern
+
+
+
+5)Difference btw String Buffer and StringBuilder
+6)Finally Block
+7)Functional Interface
+8)Difference between @Spy and @Mock
+9)2nd highest salary using sql
+
+
+
+
+******
+
+String s1 = new String("EPAM");
+s1.concat (" SYSTEMS");
+String s2 = s1.concat(" INDIA ");
+s1= s1.concat(" PVT LIMITED");
+System.out.println(s1);
+System.out.println(s2);
+
+
+
+class Parent{
+    Public void m1(){...}
+}
+class Child extends Parent{
+    private void m1(){...}
+}
+
+
+
+Input >>>  “100110101”
+Output >> “111110000”
+
+
+
+public class P
+{
+static void m1()
+{
+System.out.println("Class P");
+}
+}
+public class Q extends P
+{
+@Override
+static void m1()
+{
+System.out.println("Class Q");
+}
+}
+
+
+
+
+1. In superclass
+public void m1() throws IOException
+{
+  System.out.println("Hello");
+}
+In subclass
+public void m1() throws Exception
+{
+   System.out.println("Hi");
+}
+
+
+
+
+In base class
+public void m1() throws Exception
+{
+  System.out.println("Base");
+}
+In derived class
+void m1() throws InterrurptedException
+{
+  System.out.println("Child");
+}
+
+
+
+
+Empid, empname, salary, deptid
+Nth highest salary?
+
+
+*****
+
+Java 8, 11
+
+Spring, Springboot
+
+Microservices
+
+gRPC
+
+Pubsub
+
+Very good at design
+
+Strong debugging skills
+
+Unit testing
+
+CI/CD
+
+Security protocols OAuth/JWT/SAML
+
+Working experience with NFRs like security, performance, availability and re
+
+
+
+******
+
+1 final vs finalize
+
+2 garbage collector internal working
+
+3 SOLID principles with examples
+
+
+
+4 is the below class following the single responsibility principle and why
+
+
+
+class Account {
+
+
+
+ 
+
+
+
+    List<String> accounts = new ArrayList<String>(); 
+
+
+
+    
+
+
+
+    public void addAccount(String account) {
+
+
+
+        accounts.add(account);
+
+
+
+    }
+
+
+
+    public void clear() {
+
+
+
+        accounts.removeAll();
+
+
+
+    }
+
+
+
+    public void print() {
+
+
+
+        ....
+
+
+
+    }
+
+
+
+}
+
+ 
+
+
+
+5 Program to find first non-repeated character in a string
+
+
+
+EX : "aabbcdde" -> c
+
+ 
+
+
+
+6 Depth explanation of Singleton class
+
+    1  write it
+
+    2  what happens if multiple threads access the class at the time of the creation of the instance and how do you prevent it
+
+    3  how many whys to breach the singleton contract and what is the resolution for that explain
+
+    
+
+
+
+7 Represent 52 playing Cards Deck as a Java class. Imagine which methods could be placed inside and how do you shuffle it.
+
+
+
+8 two table A and B contains 40 and 30 records respectively find the below query output
+
+
+
+Select * from A, B
+
+
+
+9 write the junit for RestCotroller
+
+
+
+https://domain:port/getBatch
+
+
+
+[{ batches :  },,,,,,,n]
+
+
+
+10 Spring security how to achieve it
+
+11. design pattern which followed by Spring boot
+
+12. bean life cycle method
+
+13 Difference between @Spy and @Mock
+
+14 HashSet internal working
+
+15 for previous project how do you give estimate for a task in sprint
+
+
+******
+
+1) In output as a Array, first character should be in capital using java streams  
+Input : ["india","china","russia","bangladesh","indonesia"]
+Output : ["India","China","Russia","Bangladesh","Indonesia"]
+
+
+
+2)Find Average salary of male and female employees in an employee list using one stream method ??
+
+
+
+3)Given a string str, find the length of the longest substring without repeating characters.  
+
+
+
+Example:
+
+
+
+For “ABDEFGABEF”, the longest substring are “BDEFGA” and “DEFGAB”, with length 6.
+
+
+
+For “BBBB” the longest substring is “B”, with length 1.
+
+
+
+4) Below code snippets are valid or not??
+    1.abstract class Test{
+        public final void m1(){....}
+    }
+     
+    2.abstract class Test{
+        public final void m1();
+    }
+     
+    3.final class Test{
+        public abstract void m1();
+    }
+
+
+
+   4.
+    try{     
+        int a[]=new int[5];     
+        a[5]=30/0;     
+    }     
+    catch(Exception e){
+       System.out.println("Exception");
+    }    
+    catch(ArithmeticException e){
+       System.out.println("Arithmetic Exception");
+    }
+
+
+
+   5.
+    class Parent{
+        public void m1(){...}
+    }
+    class Child extends Parent{
+        private void m1(){...}
+    }
+
+
+
+   6.
+    class Parent{
+        private void m1(){...}
+    }
+    class Child extends Parent{
+        private void m1(){...}
+    }
+
+
+
+5) Which Design patterns are used and implement Singleton Design Pattern
+
+
+
+6) In SQL, Find the Second highest Salary.
+
+
+
+7) In Junit, what is the usage of @Before and implement a test case where it is throwing an Exception.
+
+
+
+******
+
+1) Input: intervals = [[1,3],[2,6],[8,10],[15,18]]
+Output: [[1,6],[8,10],[15,18]]  
+Explanation: Since intervals [1,3] and [2,6] overlap, merge them into [1,6].
+
+
+
+
+2) Design Question
+How do you a new paymentgateway implementation in the application.
+Assume there are already few payment gateways existing in the application.
+
+
+
+3) JWT Token authentication/authorization
+
+
+
+4) Create a deadlock scenario and how do you fix the scenario.
+
+
+
+5) Program to find highest experienced employee among the list of employees.
+
+
+
+****
+
+Q. {23, 34, 12, 41, 23}  find first dubplicate
+Q. find the longest substring which is a palindrome.
+Q. find pairs Input: [2, 7, 11, 15] sum = 9
+Q. Maximum profit stock buy and sell Prices = [7,1, 5, 3, 6, 4]
+Q. questions on Junit,spring boot testing , Design patterns, SOLID principles,Microservices architecture and design patterns
+
+
+***
+
+nput: ["India", "11", "5", "China", "99", "Brazil", "Japan", "3"]
+
+
+
+Output: [3, 5, 11, 99]
+
+
+
+SOLID principles with examples
+
+
+
+What is docker container
+
+
+
+Docker Deployment
+
+
+
+DockerHub
+
+
+
+Implement own ArrayLIst Iterator – make it generic.
+
+
+
+“10011010110” move zeroes to end
+
+
+
+design patterns like factory pattery , observer patter
+
+
+
+design pattern for chat application
+
+
+
+what is cursor
+
+
+
+Executor framework question on executorservice , thread pools
+
+
+
+How to create thread pool using executor framework

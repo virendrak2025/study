@@ -1,0 +1,11 @@
+API Gateway Latency increased: due to  issue
+- mapping template
+- caching
+- authorization/authentication
+- Integration Latency
+- Latency
+- also by default time out is 29 sec, if it's increased then latency
+will increased
+
+
+

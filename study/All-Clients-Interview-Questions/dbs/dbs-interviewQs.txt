@@ -1,0 +1,59 @@
+1.System Design
+2. Microservices design different components (E.g : Gateways, Different services and Different DB’s for each application, Kafka, Service communication)
+3. Missing number from sorted array and what is complexity for the given solution.
+4. Create a RestController with all the HTTP Methods (POST, PUT, DELETE, GET by ID, GET ALL) (Note : With all the required annotations)
+5. What is PathVariable
+6.Design E-Commerce application.
+7. How do you decide what technologies used for given requirement?
+8. What services used in AWS.
+9. How do you deploy the Microservice applications.
+10.How do you analyze the application performance issue (For example for GET all APIS : Expecting analysis in 360 degrees like dumps, checking different component logs…)
+11. Asynchronus and Synchronus communication
+12. Difference between Relational DB and NOSQL and how do you decide which DB to be used?
+
+
+1. Sum of prime numbers between 1 to 100.
+2. What is Microservices
+3. Difference between Spring and Spring Boot
+4. How Spring Boot loads the configurations automatically
+5. How to exclude Auto Configurations in Spring Boot
+6. How to create customized Configuration in Spring Boot (For example for multiple data sources)
+7. What are endpoints provided by actuators
+8. What is Spring Cloud and features.
+9. How to do the load balancing in Spring Cloud and Cloud AWS
+10. Display 5 high paid salary from employee table. Write DB query and java 8 stream
+11. Difference between hibernate and JPA
+12. What is advantage of Spring Data JPA
+13. How to create Docker file.
+14. What is Pass by value and Pass by reference
+15. What is Registry and Discovery in Spring Cloud.
+16. What is API Gateway
+17. How to communicate microservices
+18. Spring is cloud config server
+19. How to refresh microservice configurations
+20. What is Spring Cloud bus.
+21. What is paging and sorting in JPA
+
+
+
+************
+
+DBS Interview questions
+
+What are the diff scope in spring 
+
+In which scenario you have used global session.
+
+What is profile and to to used spring profile
+
+What is dependency injection and what are the diff types of dependency injection in spring ,have you use third di except than construction and setter
+
+What is  diff bet primary and secondary cache and how to implement secondary cache.
+
+How to write joining in jpa with three tables employee,department and location where employee having department id and location id as foreign key
+
+What is diff bet eager loading and lazy loading
+
+What is the advantage of lazy loading
+
+How to fetch data sql from three tables employee,department and location where employee having department id and location id as foreign key. Write joining query 

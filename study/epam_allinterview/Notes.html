@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Notes Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+    .sidebar {
+      width: 220px;
+      background: #f4f4f4;
+      padding: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+    .sidebar h3 {
+      margin-top: 0;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar ul li {
+      margin: 10px 0;
+      cursor: pointer;
+      color: #333;
+    }
+    .content {
+      flex: 1;
+      padding: 20px;
+    }
+    .content h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Side Navigation -->
+    <div class="sidebar">
+      <h3>Sections</h3>
+      <ul>
+        <li onclick="showContent('section1')">Section 1</li>
+        <li onclick="showContent('section2')">Section 2</li>
+      </ul>
+    </div>
+
+    <!-- Right Side Content -->
+    <div class="content">
+      <div id="section1" class="section">
+        <h2>Section 1</h2>
+        <p>This is the content for Section 1.</p>
+      </div>
+      <div id="section2" class="section" style="display:none;">
+        <h2>Section 2</h2>
+        <p>This is the content for Section 2.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showContent(id) {
+      // Hide all sections
+      document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+      // Show selected
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+</body>
+</html>

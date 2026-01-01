@@ -1,0 +1,87 @@
+sharing
+ - bond 
+ - mortgage found
+ - stock  index
+ - reporting
+
+It's not real time data, observation per day
+
+- solution tool to expose those data
+ - responsible 
+
+content specialist
+
+we don't really know each one of the data much.
+
+- graphql [direct call]
+
+graphql - maintaining separate team
+providing tool
+
+referenceid - > param id [we can check e
+- whole graphQL expose data in two file, are describe the API
+/about
+-- available model
+
+bottom of  the page schema using the expose that data.
+
+sdl - file you can find
+https://graphql.ppe.daapi.refinitiv.com/schema/sdl
+https://graphql.ppe.daapi.refinitiv.com/schema/aux
+aux file -> extension of standard file .
+how the data looks like, thos element in structured way
+aux -> describe physically,  see, graph ql application get those data, from other system(not maintain but by other team)
+graphql - load those data
+
+information provided in aux file.
+
+GX-Portal - written in angular
+which thye are configuration 
+publishing -> Model
+GASS -> merge with Gx interface(not finished)
+backend system generate file and deploy in graphql extension
+
+responsible:
+configuring spread sheep and upload.
+our system generating aux and sdl.
+
+Daapi/Usage:
+uses by graphQL api by client, collecting and aggregating
+information.
+
+------------------------
+
+confluence ---
+important 
+Daapi release - 2week.
+
+components
+GASS - 4 portal
+ - gaas 
+  - interface
+ - portal
+ - spreadsheet
+
+GX-portal.
+GraphQL // i need to cooperate with other team.
+responsiblity
+cooperation, is required, sync up with the client
+
+Graphql-To-Json-schema library // organized other session.
+
+Aux-modellibrary
+ used by GASS & GX
+GASS - producing library
+GX - verify  schema and so on
+
+we are in Schema releases
+GASS release note
+graph qul to json
+* gx potal release note
+********** interested in schema **************
+
+
+
+
+
+

@@ -1,0 +1,131 @@
+1. make a class immutable:
+
+public class Customer{
+    private  String name;
+    private  Address address;
+
+}
+public class Address {
+
+}
+
+2. Output:
+        HashSet<String> hs=new HashSet<String>();
+        hs.add(new String("AAB"));
+        hs.add(new String("ABB"));
+        hs.add(new String("AAB));
+        hs.add(new String("ABB"));
+
+        System.out.println(hs.size());
+
+
+3. Output:
+        What will be the result of compiling and running the following program ?
+
+        class NewException extends Exception {}
+        class AnotherException extends Exception {}
+        public class ExceptionTest{
+            public static void main(String [] args) throws Exception{
+                try{
+                    m2();
+                }finally{
+                    m3();
+                }catch(NewException ex){
+                    m2();
+                }
+            }
+            public static void m2() throws NewException{  throw new NewException();  }
+            public static void m3() throws AnotherException{  throw new AnotherException();  }
+        }
+ 
+
+4. Error in the program and what changes needed to remove the error:
+public enum Test{
+    BREAKFAST(7,1),LUNCH(1,2),DINNER(8,1);
+    int hh;
+    int mm;
+    Test(int h,int m){
+        assert(h>=0 && h<24):"invalid time";
+        assert(m>=0 && m<60):"invalid time";
+        this.hh=h;
+        this.mm=m;
+    }
+    public int getHour(){
+        return this.hh;
+    }
+    public int getMin(){
+        return this.mm;
+    }
+    public static void main(String[] args){
+        Test t=new BREAKFAST;
+        System.out.println(t.getHour()+":"+t.getMin());
+    }
+}
+
+5. Deployment process
+6. Spring vs Springboot
+7. Java 8 Features
+8. Functional Interfaces
+can it have default methods
+9. Code Quality , Coverage, Code Smells
+10. What Devops things you have done
+11. What is Java Streams
+System.out.println(IntStream.of(1,2,3,4,5).filter(e->e%2==0));
+12. What AWS service you have used
+13. AWS Lambda
+14. Try with Resources and when it is used
+15. @Autowire with two Beans of same interface, what will happen and if error how to resolve.
+
+
+
+
+
+[11:33 am] Bhawnesh Dipu
+
+
+
+16. Output:
+    class Parent {
+         Parent() throws IOException
+         {
+         System.out.println(
+         "parent class constructor ");
+         }
+        }
+    class Child extends Parent {
+     Child()
+     { System.out.println("child class constructor");
+     }
+     public static void main(String[] args)
+                 {
+     Child child = new Child();
+     }
+    }
+    
+17. Output:
+    class Parent
+    {
+     protected void getData()
+     {
+     System.out.println("Inside parent");
+     }
+    }
+    class Child extends Parent
+    {
+     protected void getData()
+     {
+     System.out.println("Inside Child");
+     }
+     protected void getValue()
+     {
+     System.out.println("Child");
+     }
+    }
+    public class Test
+    {
+     public static void main(String[] args)
+     {
+     Parent obj = new Child();
+     obj.getValue();
+     }
+    }

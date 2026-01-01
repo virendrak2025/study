@@ -1,0 +1,67 @@
+
+JVM Exeuction process
+ - application code
+ - Profiling data
+ - compler data strcutres
+ - code cache 
+ - jdk classes
+ - JVM
+
+
+ <----->
+
+Application code
+slim VM
+
+JIT
+ - 
+
+based on target we need to 
+generate target image window
+or unix/linux
+
+start fast:
+low resource usage:
+Minimize vulnerability:
+block of execution, may not be used by u r code.
+
+Compact packaging:
+limited to the library,
+not reached, won't be included.
+not supported dynamic proxy.
+everything done in the run time.
+use reflection, this are the classes could be used by reflection. graal doesn't know
+this classes loaded, expected to used at run time.
+
+--------------------
+We wanted to build serverless
+application, low  latency.
+
+lambda:
+read xml from s3 bucket.
+load correct jaxb package
+does some business logic validation
+read on primises data
+write to an s3 bucket
+
+-------------------
+deployed in 1 java 
+2 graal vm image.
+
+--------------------------
+reflection added:
+hibernate orm used
+
+used : quarkus
+halidion: used graalvm
+
+reflection:
+added provide a json and define in the json
+
+dynamodb : like a priority queue
+sort key: integer type: priorty of the contributer
+
+business wanted capabilities in future.
+
+
+

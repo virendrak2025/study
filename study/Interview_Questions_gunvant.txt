@@ -1,0 +1,388 @@
+
+UBS -
+collection vs stream API
+Compatible feature
+@restcontroller vs @controller and @responsebody
+@service vs @component
+Autoscaling
+spring singleton vs prototype
+string liteeral vs
+Explain you project architecture
+If you API is fetching objects and if the object is empty how you will handle it
+
+-----------
+Quatar airways Interview questions:
+
+1) What is JPA
+2) Difference between POST and PUT in RRESTFul webservices.
+3) Can we do insert with PUT? - No
+4) what responce code is created when we send POST and the object is created? - 201 (created)
+5) What IS THE RESPONSE CODE FOR GATEWAY TIMEOUT? - 504
+6) 500 - Internal server error
+7) What IS THE RESPONSE CODE FOR unauthorised? - 401
+8) What is use of stream api in java 8?
+
+================
+what is caching ?
+Whow do you write integration tests?
+What are the annotation that we need to used for testing?
+What is mean by failsafe?
+
+-----------
+
+Wissen Technology Interview Questions -
+
+1) Hashset vs Treest
+2) Sting a = "abc"
+	String b = new String("pqr");
+3) use of equals() and Hascode() methods
+4) system.out.println(0.1 * 2 == 0.2);
+	system.out.println(0.1 * 3 == 0.3);
+	What will be the output?
+5) two overloaded method 
+	one with Object as parameter and one is String as parameter
+	You are callling bu passing a null, which version of method is getting called?
+6) @RestController vs @Controller
+7) @SpringBootApplication uses
+9) How to securespring application?
+10) 
+
+---------------
+
+G + D Interview Questions - (Giesecke & Devrient MS Ind Pvt Ltd - Erandwane, Pune, Maharashtra 411004)
+
+Write a java code which find matching elements from two collections. 
+can yoy write a code with single for loop?
+Write a java code to find the positive integers from  a collection
+How to develop API to get some object from database.
+
+--------------------
+
+HCL Interview
+
+1) Explain your latest project structure.
+2) You have a list of integers and you need to unique elements without duplicates.
+How can you do this without any inbuilt data structure like HashSet or stream api with a single for loop?
+Suppose you nned to 
+Using SpringBoot how do you write a API to get object from database?
+Why there is only one abstract methos in functional interfaces?
+
+-----------------
+
+DXC Technologies Interview
+
+1) How to increase performance of your application?
+2) How to do memory management in java?
+3) How to find out memory leaks in java?
+4) What is actuator framewok in java?
+4) Internalworking of arraylist when you insert ot delete in the middle
+5) array list vs linked is vs vector which is best to use ? In case of performance.
+6) How many embeded servers in spring boot? can we have more than one embeded server? how to change embeded server? inbuilt 
+7) How to add security to your SpringBoot application?
+8) character or string data type which is safe to use in secure application
+9) How protected modifier behaves in multithreading?
+10) Spring Boot features over spring?
+11) which data type is used to store sensitive in java? char or string?
+15) 
+
+-------------------------
+
+Lera Technologies
+
+1) What is difference between == and equals()
+2) final, finally and finalise
+3) Can we override final method?
+4) What is static in java? What is static block? vs variable vs method?
+2) Did you worked on multithreading
+2) What is thread pool
+
+1) In PLSQl SP what can be done for performance improvement?
+2) SQL joins
+3) How to mprove performance of a simple SQL statement having 5 tables involving through joins.
+4) 
+
+------------
+
+
+Tata Technologies
+
+1) Difference between Interface and Abstract class
+2) Can we have implemetation in interfaces?
+3) Multiple inheritance possible in java?
+4) how to make class immutable?
+5) What is the use of immutability? if we can not extend the class?
+6) which collections you mostly used?
+7) How objects are added into HashMap  internally? What is Entry ?
+8) How to use String mutable way?
+9) StringBuffer vs StringBuilder ? which gives better performance?
+
+---------------
+
+Citius Tech 
+
+all scenario based questions- 
+
+Core Java
+1) If you have to save all bank transaction records of the day which collection you prefer?why?
+--> Arraylist -why
+	LinkedList -why
+2) In HashMap how to avoid collisions
+3) why streams API are added in java8
+4) HashMap is thread safe?
+6) Do you worked in multithreading?
+7) What is cacheing?
+8) How do you wrirt integration testing?
+9) What are annotation used in unit testcaes
+10) What is mean by failsafe?
+
+Spring Boot
+What annotations are you used in spring boot application.
+Based on the requirement you need to build an application, --> how do you design?
+
+
+------------
+
+FIS Global
+
+1) to call a microservice , what details we need?
+2) Difference between path param and query param?
+3) How deploy on docker using Kubernet
+
+4) 
+
+---------------
+
+Incedo online test - Given 
+1) Aptitude test on AWS
+2) Apptitude test on Java
+3) Java program to find all the possible combinations of the lost binary data that can replcae ? with 0 or 1
+  eg- 11100??11
+  
+
+5:00 PM Incedo interview - Not happened
+
+------------
+Infosys 
+
+Some baic questions 
+2  scenarios based ques shared through codeshare
+one program on binary array swap ans sweep n times
+
+
+---------
+
+Capgemini - Panel not connected
+
+
+------------
+
+Netcracker Interview - From Jesy George
+Java support - for telecom domain
+
+class Singleton {
+ private Singleton(){
+}
+
+private static int ID;
+private static int name;
+public static getInstance(){
+  Singleton singletonObj = new Singleton();
+ return singletonObj;
+}
+}
+
+-----------------
+
+public class HelloWorld{
+     public static void main(String []args){
+        String s1 = "abc";
+        String s2 = "def";
+        try {
+            System.out.println(s1 + s2);
+            System.out.println(s1);
+            StringBuffer s3 = new StringBuffer(s1);
+            s3.append(s2);
+            System.out.println(s3);
+            s1 = s1 + Integer.parseInt(s2);
+            System.out.println(s1);
+            } catch (Exception e) {
+                System.out.println("Base exception occurred");
+            } catch (NumberFormatException ne){
+                System.out.println("NumberFormatException exception occurred");
+            } finally {
+                System.out.println("Entered finally block");
+            }
+        }
+}
+
+What will be the output?
+
+Java-5-Java-6-Java-7-and-Java-8
+1) Waht design patterns you are familier with?
+2) What is Singleton pattern?
+
+
+
+
+====================================
+
+Infosys Interview -
+
+final vs finally
+try with resource
+Functional Interface?
+Lambda expression?
+Write a lambda expression, to get all employes whose age > 30; gender = male
+@Controller and @RequestMapping
+Spring bean scopes?
+
+
+------------
+
+For given two array, write two methods, one to dispaly intersectin, and other will display union of the arrays
+
+arr1 = [2, 7, 9, 8, 10]
+arr1 = [5, 7, 8, 10, 11]
+restIntersc = [7, 8, 10]
+
+public class TestArrays {
+public [] getInersection(arr1 [], arr2 []) {
+int [] intersectArr;
+for (int i=0, i<= arr1.length, i++) {
+  for (int j=0, j<= arr2.length, j++) {
+	if(arr1[i] == arr2[j])  {
+	intersectArr [i] = arr[i];
+	return intersectArr;
+    }
+}
+
+------------------
+
+Write a SQL query to find roll wise max salary from a Employee table 
+Ans-
+SELECT EMP.ROLE, MAX(SALARY) FROM Employee GROUP BY EMP.ROLE;
+
+================================
+Incedo Interview
+checked vs unchecked exceptions
+
+you have a list of integers as below
+10, 11, 21, 24, 1, 2, 3
+write a code using streams to get all the numbers starting with 1
+
+================
+Capgemini - Genaral questions 
+
+you have a list of integers as 10, 11, 21, 24, 1, 2, 3
+write a code using streams to get all the numbers starting with 1
+
+-------
+
+
+EMIDS Interview 
+
+1) Design a API with Spring Boot from start to end. Add functionality to GET, ADD, Update, DELETE the details of the employee and its departments.
+Use JPA, security and all required dependencies.
+
+--> will create spring initiaise with spring.io
+
+------------
+
+Infogain Interview
+
+what is default method?
+
+what is method reference in java 8?
+-> Object :: methodName 
+
+Method reference is used to refer method of functional interface. It is compact and easy form of lambda expression. Each time when you are using lambda expression to just referring a method, you can replace your lambda expression with method reference.
+There are following types of method references in java:
+
+1) Reference to a static method.
+2) Reference to an instance method.
+3) Reference to a constructor.
+
+
+memory management vs garbage collection
+
+
+What is eureka server used for?
+
+Have you worked on multithreading?
+what is Spring Web flux
+Web flux vs Spring MVC
+
+0.1 / 0.0 
+System.out.println(0.1/0.0); --> Infinity
+
+System.out.println(1/0); --> java.lang.ArithmeticException: / by zero
+
+Write a program to print a prime number
+
+----
+
+IBS - 
+
+1) How Hash map performance is improved in java 8
+2) difference between concurrency and parallelism?
+3) perm gen memory vs metaspace memory
+
+
+------------
+
+Birlasoft 
+Write a program to fing second non repeating character from String "register" ==> should print "i"
+
+-----------
+Capgemini Interview 
+
+1) Java 8 features
+2) static vs default java 8
+3) java 8 hashmap changes
+
+--
+
+Bajaj Finserv 
+
+1) What are Spring steriotype amnnotations?
+2) What is the use of @Service annotation?
+3) Annotation based vs XML based configuration
+4) Spring vs Spring Boot?
+5) How autowiring is working in spring framework?
+6) how auto configuration work in spring boot?
+7) Given array [3, 1, 2, 5] write a program to generate a result array suchthat for ith elemnt in given array the result value if product of rest of the elements
+  for ex- for number 3 in 0th position, the result array 0th position value is 1 * 2 * 5 = 10
+  Result arry = [10, 30, 15, 6]
+8) for a givem collection of Employee object, 
+   Collection <Employee> emp = new Collection<Employee>
+   
+   class Employee {   
+   Sting name;
+   String panNo;
+   int mobileNo;
+   String dept;   
+   }
+   
+   write java code to select only distinct Employee objects
+9) 
+
+---------------
+deutsche Bank Interview
+
+1) How to communicate between the APIs
+2) What is distributed tracing?
+3) What is the internal structure of the JWT token?
+4) Write a multithreading program to get even numbers from 0 to 20 from two threads
+
+My Ans-
+
+public Synchronised int [] getEvenNumbers(int [] input) {
+int [] result;
+for(int i=0; i<=input.length(); i++) {
+	if(input[i] % 2 == 0) {
+	result[i] = input[i]
+}
+return result;
+}
+}
+

@@ -1,0 +1,24 @@
+Let me go through one example
+We could have a "Domain" called "Order Management." Within this domain, an "Order" would be an "Entity" with a unique ID. The customer's address could be a "Value Object," containing details like street, city, and postcode. The "Aggregate Root" would be the "Order" itself, acting as the main point of contact for the system. You could have a "Repository" to manage orders, allowing you to retrieve and save them. If you need to create new orders, you might use a "Factory." 
+Different parts of the system, like payment or shipping, could be separate bounded contexts that interact with the "Order Management" domain. This way, each part focuses on its specific concerns, making the system more modular and easier to manage, especially during a migration.
+Domain: Order Management
+Entity: Order itself
+Aggregtor root: order
+Repository: To manage order available to you to save and retrieve
+Factory: If you crate new order you might be used factory
+Bounded context: different part of the system like Paymet and shipping.
+	could be a separate bounded context that interct with the order management domain.
+	This way, each part focus on specific concerns, making the system easier to manage, especially during a migration.
+********************************
+How do you handle the communication between different bounded contexts, like order management and payment? 
+One common approach is through asynchronous messaging, using message brokers like Kafka or RabbitMQ. This allows services to publish and subscribe to events, enabling loose coupling and scalability. Another option is synchronous communication, using APIs like REST or GraphQL, where one service directly calls another. The choice depends on the specific requirements, considering factors like latency, fault tolerance, and the need for immediate responses. It's important to design the communication patterns carefully to avoid tightly coupling the services and ensure the overall system's resilience.
+********************************
+What are the benefits of using repositories and factories in a DDD approach? 
+Repositories provide a clean abstraction over the data persistence layer, decoupling the domain models from the specific database implementation. This makes the code more flexible, testable, and easier to maintain. Factories, on the other hand, encapsulate the creation logic for complex objects, ensuring that the domain models are created correctly and consistently. This separation of concerns improves the code's readability, maintainability, and reusability, which are crucial in a microservices architecture.
+
+********************************
+How do you ensure the consistency of data across different microservices? Can you provide an example of how aggregates help maintain data integrity? 
+Ensuring data consistency in a microservices architecture can be challenging. One approach is using eventual consistency, where data is allowed to be temporarily inconsistent but eventually becomes consistent. This can be achieved using event driven architectures where services publish domain events, and other services consume these events to update their data. Another approach is using distributed transactions, but this can introduce complexity and impact performance. Implementing compensation logic to handle failures and maintain data consistency is also important. The key is to choose the appropriate consistency model based on the specific requirements of each microservice and the overall system.
+********************************
+How would you handle domain events in an order management system? 
+ In an order management system, domain events can be used to communicate changes to other services. For example, when an order is placed, an "OrderCreated" event can be published. Other services, like the inventory service or the shipping service, can subscribe to this event to update their data accordingly. This event-driven approach promotes loose coupling between services, allowing them to evolve independently. Domain events also provide a clear audit trail of changes within the system, making it easier to understand the flow of information.

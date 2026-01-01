@@ -1,0 +1,36 @@
+what is auto configuration in springboot?
+what is flatmap() in java8?
+what is functional interface?
+what are the functions in stream api you have used?	
+what are constrainst of rest api
+some questions from previous project
+difference between hashtable and hashmap?
+what are some of the chalenges of microservices?
+what is difference between git rebase and git merge?
+How to create a rest api -> steps
+what if springboot autoconfigure a db but we dont have a data source?
+
+----------------------------------------------------------------------------------------------
+
+•	Java Stream API
+•	difference between comparator & comparable
+•	convert list of objects with specific field to a map of key value
+•	Generics in Java
+•	Reactive Rest API
+•	JUnits with AOP
+•	List Stream API with grouping by a field from the object
+•	Design pattern used in previous project.
+•	basic understanding of CICD
+•	what is auto configuration in springboot?
+•	what is flatmap() in java8?
+•	what is functional interface?
+•	what are the functions in stream api you have used?
+•	what are constrainst of rest api
+•	some questions from previous project
+•	difference between hashtable and hashmap?
+•	what are some of the chalenges of microservices?
+•	what is difference between git rebase and git merge?
+•	How to create a rest api -> steps
+•	what if springboot autoconfigure a db but we dont have a data source?
+
+Write java 8 code to convert list of user with username and role to Map<String,List<String>> where key = userName and List<String> is roles for that user

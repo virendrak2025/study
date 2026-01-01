@@ -1,0 +1,765 @@
+https://kb.epam.com/display/GDOKB/Java+Interview+Questions
+https://kb.epam.com/display/GDOKB/GS+-+QA+Interview+Questions
+https://kb.epam.com/pages/viewpage.action?pageId=1437812413
+Below is Java incubation link which will have all the tutorial links for Java, Java 8, Spring, Spring Boot and microservices:
+https://kb.epam.com/display/GDOKB/GS+Java+Incubation(Just get tutorial links from here)
+
+
+
+Java Basics
+1)What is encapsulation and how it is useful?
+2)What is overriding? why it is called runtime polymorphism and other questions around it?
+3)What if overridden method throws exception? 
+4)Interface vs Abstract class and after java 8 what is the major diff, between them?
+5)Comparator interface in java
+6)Global exception handling
+7)Try-catch different scenarios
+8)Throws keyword purpose and questions around it
+9)Exception propagation
+10)Anonymous class vs Lambda and Functional interface
+
+
+Java 8
+11)Stream API concepts
+a) findFirst() vs findAny() with parallel stream
+b) flatMap()
+c) Use of supply functional interface in stream api
+d) Which all stream api methods used
+
+[14-10-2022 12:59 pm] Khushboo Vansh
+12)Multithreading 
+a) Class level lock vs object lock
+b) Lock vs synchronised keyword, 
+c) Executor framework, 
+d) Future vs completable future
+
+https://kb.epam.com/display/GDOKB/Java+Interview+Questions
+https://kb.epam.com/display/GDOKB/GS+-+QA+Interview+Questions
+https://kb.epam.com/pages/viewpage.action?pageId=1437812413
+Below is Java incubation link which will have all the tutorial links for Java, Java 8, Spring, Spring Boot and microservices:
+https://kb.epam.com/display/GDOKB/GS+Java+Incubation(Just get tutorial links from here)
+
+
+Spring Boot
+
+-Spring boot basics/Microservices?
+(Application factory and bean factory, Purpose of @bean, Disable autoConfig, Diff design patterns, prototype vs singleton scenarios)
+-Hibernate and SQL
+(Second level cache and Union All SQL query)
+-Security implemented using JWT?
+-Eureka and API gateway use?
+
+
+Q)Core java questions(Multithreading and synchronizations)
+Q)Stream api problem
+    get any 15 authors with unique surname in uppercase and age above 50(Povided Author class with some fields)
+Q)coding question findFirstNonRepeatingcharacter
+    String s = "AAnish"
+Q)Design patterns Factory , adaptor
+Q)Sql queries using joinsnand difference between NAtive Query and Normal Query
+Q)Exception hierarchy
+Q)SOLID principles with example
+Q)Mockito unit testing (Question on @Spy,@Mock,@injectMocks)
+Q)
+public class Student {
+int rollNumber;
+  Student(int n){
+    rollNumber = n;
+  }
+}
+
+
+
+import java.util.HashSet;
+import java.util.Set;
+public class HashSetDemo {
+
+
+
+public static void main(String[] args) {
+
+
+
+  Set<Student> students = new HashSet<Student>();
+    
+    students.add(new Student(1));
+    students.add(new Student(3));
+    students.add(new Student(4));
+    students.add(new Student(1));
+    students.add(new Student(3));
+    
+    System.out.println(students.size());
+  }
+}
+What will be output..? and how to configure equals and hashcode methods in student class..?
+Q)class Parent{    
+  void msg()throws ArithmeticException {  
+    System.out.println("parent method");  
+  }    
+}      
+public class Test11 extends Parent{    
+  void msg()throws Exception {  
+    System.out.println("child method");  
+  }    
+    
+  public static void main(String args[]) {    
+   Parent p = new Test11();    
+     
+   try {    
+   p.msg();    
+   }  
+   catch (Exception e){}   
+    }    
+}  
+what will be output..?
+
+
+Q) Create a collection of names, e.g.  "Dave", "Joe", "Ryan", "Iyan", "Ray", and print person’s name capitalized.
+
+
+Intro
+Reverse the string with special character
+How to create Immutable class
+Spring scope
+Types Of IOC
+Hibernate supports native query?
+What is N+1 Problem? How we resolved?
+What is Cache in Hibernate?
+What is Iterator Design Patterns
+Exception Hierarchy
+Singleton design pattern in java
+How to handle Exception in spring boot
+What is auto-wiring
+Diff between Arraylist vs LinkedList
+Diff between Comparable vs Comparator
+Diff between hashset vs treeset
+What is default scope of spring?
+Overloading Scenario
+SOLID
+Microservice DP
+Exception Scenario
+What Is REST
+What is Idempotency
+Which methods are Idempotency and safe
+
+Autowiring types
+
+What is ref tag
+
+Equals and Hashcode contract
+
+What is default Implementations of Equals and Hashcode mathod
+
+What Time complexity and Space complexity
+
+how to calculate Time complexity and Space complexity
+
+Any mechanism to implement Concurrent Hashset
+
+
+
+
+****
+
+Hi Supriya Karangula
+
+please find the below question
+
+if u have any question pls connect
+
+
+
+Gs Intw
+-------
+Q)oops
+  Encapsulation
+  Polymorphism
+
+
+
+Q)Spring vs Spring Boot
+Q)Microservice
+Q)Synchronization
+Q)Custom Excetion
+Q)How to check the Response means is it correct or not
+Q)How r writting the Test cases
+Q)What r the Annotation used in writing the junit
+Q)Spring related Annotation for Junit
+Q)Explain @SpringBootApplication
+Q)@Controller vs @Service @Repository
+Q)Design Pattern like Singleton,Factory,Proxy,Decorator...
+Q)public static void main(String[] args) {
+
+
+
+                      
+
+
+
+                      
+
+
+
+                       Employee e1=new Employee("Sravan", 23, "Hyderabad", 7, "Delivery");
+
+
+
+                       Employee e2=new Employee("Vishwas", 145, "Bangalore", 20, "Production");
+
+
+
+                       Employee e3=new Employee("Suvit", 67, "Pune", 12, "Core");
+
+
+
+                       Employee e4=new Employee("Dhiraj", 5236, "Pune",15, "Core");
+
+
+
+                       Employee e5=new Employee("Anshu", 74545, "Pune", 9, "Delivery");
+
+
+
+                       Employee e6=new Employee("Pulkit", 15556, "Bangalore", 14, "Delivery");
+
+
+
+                       Employee e7=new Employee("Anuradha", 7852, "Pune", 14, "Production");
+
+
+
+                       Employee e8=new Employee("Srikrishna", 6712, "Hyderabad", 11, "Production");
+
+
+
+                       Employee e9=new Employee("Vidya", 2147, "Bangalore", 5, "Core");
+
+
+
+                       Employee e10=new Employee("Kunal", 12365, "Bangalore", 8, "Production");
+
+
+
+                       Employee e11=new Employee("Prashant", 2547, "Hyderabad", 6, "Production");
+
+
+
+                       Employee e12=new Employee("Walter", 62112, "Hyderabad", 10, "Delivery");
+
+
+
+                      
+
+
+
+                       List<Employee> empList=Arrays.asList(e1,e2,e3,e4,e5,e6,e7,e8,e9,e10,e11,e12);
+
+
+
+                      
+
+
+
+                       empList.stream().filter( e ->
+
+
+
+                       {
+
+
+
+                                   System.out.println("Filtering");
+
+
+
+                                   return e.getCity().startsWith("P");
+
+
+
+                       });
+
+
+
+}
+
+
+
+}
+
+
+
+what will be the output
+sort employee object based on ename with Java 8
+---------------------------------------------------------------------------------------------------------------
+Q)Can we add constructor and static method in abstract class
+---------------------------------------------------------------------------------------------------------------
+Q)class Teststringcomparison1 {
+    public static void main(String args[]) {
+        String s1 = "Sachin";
+        String s2 = "Sachin";
+        String s3 = new String("Sachin");
+        String s4 = "Saurav";
+        System.out.println(s1.equals(s2));
+        System.out.println(s1.equals(s3));
+        System.out.println(s1==s3);
+        System.out.println(s1.equals(s4));
+    }
+}
+what is the output of the program
+------------------------------------------------------------------------------------------------------------------
+Q)class Parent{   
+
+
+
+ void msg()throws ArithmeticException {
+
+
+
+   System.out.println("parent method");
+
+
+
+ }   
+
+
+
+}   
+
+
+
+  
+
+
+
+public class TestChild2 extends Parent{   
+
+
+
+ void msg()throws Exception {
+
+
+
+   System.out.println("child method");
+
+
+
+ }   
+
+
+
+  
+
+
+
+ public static void main(String args[]) {   
+
+
+
+  Parent p = new TestChild2();   
+
+
+
+   
+
+
+
+  try {   
+
+
+
+  p.msg();   
+
+
+
+  }
+
+
+
+  catch (Exception e){}  
+ }   
+what is the output
+
+
+
+
+* basic intro
+* any major issue faced while working on previous project
+* @conditional Annotation
+* Created Rest Api for product creation
+* Java 8 functional interface
+* create a generic BiPredicate functional interface
+* Stream api internal chaining
+* difference - map() and filter()
+
+
+///
+
+[15-11-2022 01:42 pm] Usha Tadimeti
+public class StringTest {
+
+
+   public static void main(String[] args) {        String str1="String";        String str2=new String("String");        String str3=new String("String").intern();
+
+
+       System.out.println(str1==str2);          System.out.println(str1==str3);        System.out.println(str2==str3);        System.out.println(str2.equals(str3));    }
+}
+
+[15-11-2022 01:43 pm] Usha Tadimeti
+public static void main(String[] args) {
+
+
+    Employee e1=new Employee("Sravan", 23, "Hyderabad", 7, "Delivery");    Employee e2=new Employee("Vishwas", 145, "Bangalore", 20, "Production");    Employee e3=new Employee("Suvit", 67, "Pune", 12, "Core");    Employee e4=new Employee("Dhiraj", 5236, "Pune",15, "Core");    Employee e5=new Employee("Anshu", 74545, "Pune", 9, "Delivery");    Employee e6=new Employee("Pulkit", 15556, "Bangalore", 14, "Delivery");    Employee e7=new Employee("Anuradha", 7852, "Pune", 14, "Production");    Employee e8=new Employee("Srikrishna", 6712, "Hyderabad", 11, "Production");    Employee e9=new Employee("Vidya", 2147, "Bangalore", 5, "Core");    Employee e10=new Employee("Kunal", 12365, "Bangalore", 8, "Production");    Employee e11=new Employee("Prashant", 2547, "Hyderabad", 6, "Production");    Employee e12=new Employee("Walter", 62112, "Hyderabad", 10, "Delivery");
+
+
+   List<Employee> empList=Arrays.asList(e1,e2,e3,e4,e5,e6,e7,e8,e9,e10,e11,e12);
+
+
+   empList.stream().filter( e ->    {        System.out.println("Filtering");        return e.getCity().startsWith("P");    });    }
+
+
+}
+
+[15-11-2022 01:43 pm] Usha Tadimeti
+
+public class Test {
+
+    public static void calculate(Integer a,Integer b) {        System.out.println("Result is: "+(a-b));    }
+
+    public static void calculate(int a,int b) {        System.out.println("Result is: "+(a+b));    }
+
+    public static void main(String[] args) {        calculate(10, 5);    }
+}
+
+
+
+
+Please find my interview experience.
+
+(Q.) find if a string is palindrome, given that one deletion is allowed
+    /*
+        aabaa => true
+        aabcaa => true (post 1 delete - b or c)
+        aabcdeaa => false (post 1 delete also cannot be made palindrome)
+    */
+    public boolean isPalindromeWith1Deletion(String str){
+
+    }
+
+(Q.) Reverse a string with special characters
+
+/*
+
+abc.xyz-pqr => rqp.zyx-cba
+/gH?yZx => /xZ?yHg
+
+
+
+*/
+private static String reverseSpecial(String input){
+
+
+
+}
+
+
+
+(Q.) Given a string s, find the first non-repeating character in it and return its index.
+
+class P {
+public int m1() {
+Sysout("parent");
+}
+}
+class C extends P{
+public String m1(){
+Sysout("Child");
+}
+}
+
+class Test{
+public static void main(String[]args){
+P p =new P();
+p.m1(); // parent
+p.m2(); // compile error
+
+C c =new C();
+c.m1();
+
+c.m2();
+
+P p =new C();
+p.m1(); Parent
+p.m2(); error
+}
+}
+
+
+
+where to use Interface and Abstract class scenario based
+How to create Immutable class
+Spring Container
+Internal working of HashMap
+What is Cache in Hibernate?
+Exception Hierarchy
+Singleton design pattern in java
+How to handle Exception in spring boot
+@Qalifier annotation.
+How to add Custom Objects in Hashset and Treeset.
+Diff between LinkedHashMap and Hashmap
+Diff between Arraylist vs LinkedList
+Diff between Comparable vs Comparator
+Bean scops in Spring
+Overloading Scenario
+What is Idempotency
+Equals and Hashcode contract
+What is default Implementations of Equals and Hashcode method
+how to calculate Time complexity and Space complexity
+Any mechanism to implement Concurrent Hashset?
+
+
+
+Questions asked :
+1.challanges faced in the recent project and how u solved it
+2.what are the performannce issues with synchronized list and copyonwritearraylist and how to optimize.
+3.what are wait and notify?
+4.how do you debug streams
+5.sorting list of employee(firstname, lastname, age, sal) objects by firstname then lastname then age then sal
+6.bifunction implementation
+7.decorator and strategy design patterns
+8.given a list of employee(name, age, sal), WAP to print employees having sal>1000 in a map(key sal, vlaue is list employee)
+9.what is a functional interface
+10.what are the predefined functional interfaces in java
+11.given an array [5,3,6,1,7] and index = 2, WAP to print {6,1,7,5,3}
+12.richardson maturity model
+13.12factor rules
+14.CAP theorem
+15.resiliency in microservices
+16.distributed transactions in microservices
+
+
+
+
+
+
+[22-11-2022 05:42 pm] Khushboo Vansh
+Problem Statement:
+Given a list of student test scores, find the best average grade.
+ Each student may have more than one test score in the list.
+
+ Complete the bestAverageGrade function in the editor below.
+ It has one parameter, scores, which is an array of student test scores.
+ Each element in the array is a two-element array of the form [student name, test score]
+ e.g. [ "Bobby", "87" ].
+ Test scores may be positive or negative integers.
+
+ If you end up with an average grade that is not an integer, you should
+ use a floor function to return the largest integer less than or equal to the average.
+ Return 0 for an empty input.
+
+ Example:
+
+ Input:
+ [ [ "Bobby", "87" ],
+     [ "Charles", "100" ],
+     [ "Eric", "64" ],
+     [ "Charles", "22" ] ].
+
+ Expected output: 87
+ Explanation: The average scores are 87, 61, and 64 for Bobby, Charles, and Eric,
+ respectively. 87 is the highest.
+
+
+
+[22-11-2022 05:42 pm] Khushboo Vansh
+Signatue:
+
+public static Integer bestAverageGrade(String[][] scores) {
+}
+
+Test Cases:
+
+Input :
+{{"Sarah", "91"},
+                        {"Goldie", "92"},
+                        {"Elaine", "93"},
+                        {"Elaine", "95"},
+                        {"Goldie", "94"},
+                        {"Sarah", "93"}}
+Output: 94
+
+
+
+
+*****
+
+1)List.of(1,2,3,4): find the sum of square of even numbers using java 8 streams
+
+
+
+2)class Teststringcomparison1 {
+    public static void main(String args[]) {
+        String s1 = "Sachin";
+        String s2 = "Sachin";
+        String s3 = new String("Sachin");
+        String s4 = "Saurav";
+        System.out.println(s1.equals(s2));
+        System.out.println(s1.equals(s3));
+        System.out.println(s1==s3);
+        System.out.println(s1.equals(s4));
+    }
+}
+what is the output of the program
+
+
+
+3)Project explanation with architecture
+4)Monolithic and microservice
+5)@qulifier
+6)@Component
+7)Exception handling in spring boot
+8)System design
+
+
+
+End user is able to see 3 records on screen and he want to update some changes for all records.eg
+
+
+
+
+First Name    Department          City             Pincode
+
+
+
+A                Computer        Pune            1111
+B                IT                Mumbai            2222
+C                E&TC            Hyd                3333
+
+
+
+-------User want pincode 4444 to be updated for all record----
+
+
+
+##########  OUTPUT   ##########
+
+
+
+First Name    Department          City             Pincode
+
+
+
+A                Computer        Pune            4444
+B                IT                Mumbai            4444
+C                E&TC            Hyd                4444
+
+
+
+-------User want City Delhi to be updated for all record----
+
+
+
+##########  OUTPUT   ##########
+
+
+
+First Name    Department          City             Pincode
+
+
+
+A                Computer        Delhi            4444
+B                IT                Delhi            4444
+C                E&TC            Delhi            4444
+
+
+
+
+9)Hashmap changes in java 9
+10)Which methodology you are using in your SDLC
+11)What are the Scrum ceremonies
+12)how you pipeline is builidng your code
+13)Which builing tool you are using.Do you know gradle ?
+14)All Java 8 new features
+15)Optional class in java 8
+16)Synechronus and Asynechronus communication
+17)How do you write get end point
+18)
+
+
+
+
+*******
+
+public class InternExample{  
+public static void main(String args[]){  
+String s1=new String("hello");  
+String s2="hello";  
+String s3=s1.intern();//returns string from pool, now it will be same as s2  
+System.out.println(s1==s2);//false because reference variables are pointing to different instance  
+System.out.println(s2==s3);//true because reference variables are pointing to same instance  
+}}
+Why functional interfaces?
+
+Design patterns & Design Principles
+
+Can functional interface have one static, default & abstract methods?
+
+Convert array to arraylist vice-versa
+
+Explain the structure of treeset and linkedHashMap
+
+Can we modify the collections while iterating & ConcurrentModificationException?
+
+ConcurrentHashMap Working
+
+Lazy & Early initialization
+
+Why @Override
+
+Why strings are mutable?
+
+Which methods of hashmap needs to be override if keys are mutable objects and why?
+
+Scope of beans in springboot
+
+Types of autowiring
+
+Java 8 features, about metaSpace in java 8
+
+Dependency Injection, DAO
+
+
+
+
+******
+
+
+Just now my discussion is completed with GSGR. PFB the questions asked.
+
+ 
+
+1)Introduction about project.
+2)Candidate introduction, project roles and repsonsibilities.
+3)Main concentration on porject roles and understating of project, tech stack of proect
+4)How your applications are communicating?
+5)Internal working of hashmap
+6)Difference between arraylist and copyonwritearraylist.
+7)Java8 enhancement of hashmap?
+8)class TestCode {
+
+    public static void main(String args[]) {
+        String s1 = "Sachin";
+        String s2 = "Sachin";
+        String s3 = new String("Sachin");
+        String s4 = "Saurav";
+        System.out.println(s1.equals(s2));
+System.out.println(s1==s2);
+System.out.println(s1.equals(s3));
+System.out.println(s1 == s3);
+System.out.println(s1.equals(s4));  }
+}
+9)List.of(1,2,3,4): find the sum of square of even numbers using java 8 streams
+10)What all java8 concenpts used in project?
+11) SOLID principles and how you identifid the use of them in your project.
+12) What design patterns used in your project. Why you used?
+13) Questions on delivery process like build tool, version tool, code reviews.
+14)what is your sprint velocity, sprint weeks? how many story points you generally take?

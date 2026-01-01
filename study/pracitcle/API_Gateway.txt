@@ -1,0 +1,45 @@
+API Gateway Latency increased: due to  issue
+- mapping template
+- caching
+- authorization/authentication
+- Integration Latency
+- Latency
+- also by default time out is 29 sec, if it's increased then latency
+will increased
+
+API Gateway Throttling
+ - Account Limit
+	> API Gateway throttles request at 10000 rps across all API
+	> soft limit that can be increased upon request
+ - In case of throttling => 429 Too Many request ( retriable error)
+ - Can set stage limit and method limits to improve performance
+
+
+Improve the perofmance(throttling)
+1. Stage limit & Method limits to improve the performance
+2. define usage plans to throttle per customer
+
+just Like Lambda Concurrency, one API that is overloaded, if not limited,
+can cause the other API to be throttled
+
+504 Integration failure - ex End point request timed-out exception API Gateway request time out after 29 second maximum
+
+
+********* AWS API Gateway - CORS **************
+- CORS must be enabled when you receive API call from another domain
+- The OPTIONS pre-flight reuqest must contain the following headers:
+	> Access-Controll-Allow-Methods, Headers, Origin
+- CORS can be anabled through the console
+
+API Gateway Security
+IAM Permission
+Authentication=IAM and Authorization= IAM policy
+I AM credentials are in headers
+
+
+Security categories: resource, cognito user pools, Lambda Authorizer,
+
+
+
+
+

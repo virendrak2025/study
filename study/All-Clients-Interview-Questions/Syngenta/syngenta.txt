@@ -1,0 +1,13 @@
+most challenging task in project
+how to store data of user specific to the country they belong to : how will you design
+LoadBalancing
+how to avoid memory leak in application
+What is threading
+how to authenticate your apis
+difference between where and having clause
+Microservice advantages .
+Merge Two sorted Array
+how to enable disable configuration based on property in property file
+java 8 functional interface and questions around it
+create a cricket-academy get and post api
+difference between concurent and synchronised collection

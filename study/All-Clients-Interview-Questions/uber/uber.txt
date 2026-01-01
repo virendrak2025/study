@@ -1,0 +1,234 @@
+1) Find longest palindromic substring. It should work in eclipse. I solved it by brute force method.
+2) Explain current architecture of project.
+3) How JWT works?
+4) How do you Authenticate requests?
+5) If you are learning some technology and team is also learning that technology but we need to deliver some functionality in same technology then how you will handle that situation.
+6) Most of the time spent on algorithm and current Architecture of the project.
+
+
+
+this was the first round qn:
+
+Careem wants to run a ‘Free Pizza’ promotion. Plan is to give a total of 1 Million free pizzas.
+The promotion has gotten a lot of attention on social media so all of the 1 Million free pizzas are expected to be consumed within very short period of time. Assume this is the first time Careem is doing such a promotion and you have been asked to design the system for it that can in future be used for other similar promotions. You can assume that once Free Pizza is ordered it will be delivered automatically.
+
+
+
+Round - 1 : 
+=========
+Taken by Vishwanth Tata 
+1 hour - 1 System design Question + 1 coding question
+---------
+	1) Design a zoomcar (car rental system) 
+
+	2)Given an array of number, you need to select all pairs such that sum is equal
+Sample Input = [1,2,3,4,5]
+output = [ (1,4),(2,3)], [(1,5),(2,4)], [(2,5), (3,4)]
+
+- Give approach,and was asked to code 
+=======================================================================================
+
+Round - 2 : 
+=========
+Taken by Dhirendra Kumar 
+1 hour - Project related question+ Basic Java questions 
+----------
+	1) - Expalain any 1 of your Previous projects - High level Overview, Components owned by you(your role)
+													issues faced in production - how did you debug
+	
+	2) Java Questions - Basic questions
+		- methods in Object class 
+		- equals() , hashCode()
+		- some questions on what DS you would use to store for storing , a sample data was given -
+				answered HashMap - why HashMap
+		- what is TreeMap
+		- deadlock - conditions, how to prevent , livelock
+		- basic Garbage collection, when static instances get GCed 
+=======================================================================================
+I felt the expectation form both interviewers was to know basic concepts(or any concepts that we know) we should know well 
+All java questions in the 2nd round was asked from the answers that I gave.
+
+
+
+
+
+Method overriding with example
+Synchronization and its drawback
+If parend class method throw checked exception and child class throw different example the what will happed and vice versa in details
+stack and heap memory in details
+garbage collection in details
+how to delete duplicate from List in java 7
+how to remove duplicate from list using java 8(with syntax)
+how to iterate map using java 7 
+how to iterate map using Java 8 how to remove duplicate from list using java 8
+internal working of Transaction
+
+
+Type of Bean and how to declare the bean(Syntax expectation)
+How to write rest api in spring boot(Complete flow starting )
+difference between @GetMapping and @RequestMapping
+difference between @QueryParam and @PathVariable
+how to exclude some class while spring boot is starting at boot time
+How to get some value from properties file to java class
+How to get Multiple value from properties file to java class
+explain @Profile
+What type of value we can return from controller other than JSON and XML
+
+Junit Annotation and explanation (@Test, @AssertTrue , @AssertFalse ,@AssertEqual.....)
+Mockito  Annotation and explanation (When().then() , Throw().When() , Spy() , Verify,........)
+@Before and @BeforeClass
+Why do we use Power Mockito if we have Mockito
+
+
+
+
+
+How many element will be there in below Map
+
+ 
+
+Map<Integer, String> map = new HashMap<>();
+map.put(1, “test”);
+map.put(2, “test1”);
+map.put(3, “test”);
+
+===============================================
+
+Iterate the above Map
+
+================================================
+
+List contain these element , Write the Java program to remove the duplicate using Java 8
+
+test
+test1
+test
+
+================================================
+
+What will be the below  program execution 
+
+ 
+
+
+public class Test {
+public static void main(String args[]) {
+try {
+  int x = 100/0;
+}
+catch (Exception exception) {
+  System.out.println("3rd block = Exception");
+}
+catch (ArrayIndexOutOfBoundsException exception) {
+  System.out.println("1st block = ArrayIndexOutOfBoundsException");
+}
+catch (ArithmeticException exception) {
+  System.out.println("2nd block = ArithmeticException");
+}
+}
+
+
+
+
+[13-12-2022 06:42 pm] Praveen Kumar3
+How many element will be there in below Map
+ 
+Map<Integer, String> map = new HashMap<>();
+map.put(1, “test”);
+map.put(2, “test1”);
+map.put(3, “test”);
+===============================================
+Iterate the above Map
+================================================
+List contain these element , Write the Java program to remove the duplicate using Java 8
+test
+test1
+test
+================================================
+What will be the below  program execution 
+ 
+
+public class Test {
+public static void main(String args[]) {
+try {
+  int x = 100/0;
+}
+catch (Exception exception) {
+  System.out.println("3rd block = Exception");
+}
+catch (ArrayIndexOutOfBoundsException exception) {
+  System.out.println("1st block = ArrayIndexOutOfBoundsException");
+}
+catch (ArithmeticException exception) {
+  System.out.println("2nd block = ArithmeticException");
+}
+}
+ 
+==================================
+How Many object will be created in the memory
+
+String s = new String("test");
+String s1 = new String("test");
+ 
+String s = "test";
+String s = "test";
+
+[13-12-2022 06:42 pm] Praveen Kumar3
+Print the output of Below Program
+ 
+ 
+class Test{
+    int i;
+    static int j;
+    {
+        System.out.println(" Instance Block 1. Value of i = "+i);   
+    }
+    static{
+        System.out.println(" Static Block 1. Value of j = "+j);
+        method_2();
+    }
+    {
+        i = 5;
+    }
+    static{
+        j = 10;
+    }
+    Test(){
+        System.out.println(" Welcome to InterviewBit ");
+    }
+    public static void main(String[] args){
+        Test ib = new Test();
+    }
+    public void method_1(){
+        System.out.println(" Instance method. ");
+    }
+    static{
+        System.out.println(" Static Block 2. Value of j = "+j);
+    }
+    {
+        System.out.println(" Instance Block 2. Value of i = "+i);
+        method_1();
+    }
+    public static void method_2(){
+        System.out.println(" Static method. ");
+    }
+}
+
+
+
+
+[Yesterday 04:47 pm] Vinay Lakkam
+Hi, I learnt from Praveen that the Uber interviewer is expecting the candidate to be ready with POSTman and a skeleton spring boot project. So, please have this installed on your laptop before appearing for interview.
+ like 3
+
+[Yesterday 04:50 pm] Vinay Lakkam
+Here is the list
+IDESkeleton spring boot project on IDE with web and devtools dependenciesSkeleton core java project on IDE with Main classPOSTMAN clientDB like mysql / postgress
+
+
+
+
+
+
+
+

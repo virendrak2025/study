@@ -1,0 +1,9 @@
+1.Monolith vs Microservices
+2.Microservices standards & best practices
+3.What level of Richardson Maturity Model was achieved for your Project REST endpoints
+4.CI/CD tools used
+5.Development lifecycle
+6.Did you use Kubernetes?
+7.Build tool used - Maven/Gradle
+8.How would you secure your application, on cloud or otherwise.
+

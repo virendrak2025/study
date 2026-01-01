@@ -1,0 +1,62 @@
+
+
+Hi Team, Pls find questions asked from one of the member with SCF-PRG (Screw Fix) client discussion-SCF-PRG (Screw Fix)
+Client Round -
+-Introduction and last project details along with tech stack.
+-What all collections have you used in your project?
+-Hashmap vs ArrayList
+-Hash collision-What are the preferred keys in Hashmap?
+-How to make object as an immutable?
+-What are the new things we can do in an interface since Java 8?
+-interface vs abstract class since Java 8.
+-What are stream api? - Intermediate vs terminal operations.
+-Map vs FlatMap
+-internal implementation of Hashmap
+-Can a value get lost in a Hashmap?
+-importance of hashCode, equals method 
+-What if we pass null as key in Hashmap?
+-What if we pass null as key multiple times? -public void trimAll(List<String> input) --Implement the trimAll functionality -What is REST? 
+-REST vs SOAP
+-Http statuses
+-Put vs Post
+-When to use PUT and Patch
+-What are SOLID principles?
+-IoC 
+-dependency injection and its types vs dependency inversion
+-CI/CD pipeline.
+-What is mockito? How/Why do we use it?
+-What is Junit testing? How would test a method that has void as return type?
+-What is pair programming?
+-Did you like to work with this pair programming model?
+
+
+
+
+SCF-PRG Client Round - -Introduction and last project details along with tech stack.
+ -What is pair programming? 
+ -What are SOLID principles? 
+ -What are the new things we can do in an interface since Java 8? 
+ -interface vs abstract class since Java 8. 
+ -What are stream api? 
+ - Intermediate vs terminal operations.
+ -map vs flatmap
+ -What all collections have you used in your project? 
+ -Hashmap vs ArrayList 
+ -internal implementation of Hashmap 
+ -Can a value get lost in a Hashmap? 
+ -importance of hashCode, equals method 
+ -What are the preferred keys in Hashmap? 
+ -What if we pass null as key in Hashmap? 
+ -What if we pass null as key multiple times? 
+ -What is REST? 
+ -REST vs SOAP 
+ -Http statuses 
+ -Put vs Patch 
+ -IoC vs dependency injection vs dependency inversion 
+ -CI/CD pipeline. 
+ -What is mockito? How/Why do we use it? 
+ -What is Junit testing? How would test a method that has void as return type?
+ 
+ 
+ 
+ 
